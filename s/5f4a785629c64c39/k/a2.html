@@ -17,11 +17,11 @@
 .name input{flex:1;min-width:0;border:0;background:none;outline:0;font:400 calc(56*var(--u))/1.2 H;color:var(--pen);padding:0 .1em}.name input::placeholder{color:var(--pen);opacity:.30}
 .name+p{font-size:calc(15*var(--u));margin-top:calc(8*var(--u))}
 .by{position:relative;font-size:calc(16*var(--u));line-height:1.55}.by strong{font-weight:400;font-size:calc(27*var(--u));letter-spacing:.06em;display:block;line-height:1.35}
-.han{position:absolute;right:calc(18*var(--u));top:calc(-16*var(--u));width:calc(96*var(--u));height:calc(96*var(--u));color:#d8301c;opacity:.86;transform:rotate(-2.4deg);mix-blend-mode:multiply}
+.han{position:absolute;right:calc(18*var(--u));top:calc(-16*var(--u));width:calc(96*var(--u));height:calc(96*var(--u));color:#d8301c;border:calc(4.4*var(--u)) solid;border-radius:calc(4*var(--u));writing-mode:vertical-rl;font:400 calc(29*var(--u))/1 L;padding:calc(2*var(--u)) calc(1*var(--u));letter-spacing:-.02em;opacity:.86;transform:rotate(-2.4deg);mix-blend-mode:multiply}
 .ken{display:grid;grid-template-columns:calc(46*var(--u)) minmax(0,1fr);border-bottom:calc(2.6*var(--u)) solid var(--k)}
 .lb{background:var(--k);color:#fff;writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;letter-spacing:.5em;font-size:calc(18*var(--u))}
 h1,.h{font:400 calc(127*var(--u))/1 L;color:var(--ink);padding:calc(8*var(--u)) calc(14*var(--u)) calc(6*var(--u));white-space:nowrap;font-feature-settings:'palt'}
-h1 span{display:inline-block;transform:scaleX(.80);transform-origin:0 0;margin-right:-20%}
+h1>span{display:inline-block;transform:scaleX(.795);transform-origin:0 0}
 .tb{display:grid;grid-template-columns:calc(350*var(--u)) calc(118*var(--u)) repeat(6,calc(50*var(--u))) 1fr}
 .tb>*{border-right:calc(1*var(--u)) solid var(--k);border-bottom:calc(1*var(--u)) solid var(--k);min-height:calc(62*var(--u));display:flex;align-items:center;padding:0 calc(14*var(--u))}
 .tb .hd{min-height:calc(30*var(--u));justify-content:center;font-size:calc(14*var(--u));letter-spacing:.5em;background:color-mix(in srgb,var(--k) 12%,transparent);padding:0}
@@ -47,9 +47,9 @@ h1 span{display:inline-block;transform:scaleX(.80);transform-origin:0 0;margin-r
 .s{padding:calc(12*var(--u)) calc(30*var(--u)) calc(16*var(--u)) calc(10*var(--u));font-size:calc(11*var(--u))}.f{border-width:calc(1.8*var(--u))}
 .top{grid-template-columns:1fr auto}.ttl{font-size:calc(31*var(--u));border-bottom-width:calc(4*var(--u));order:-1;justify-self:start}.top>span:first-child{display:none}.date{font-size:calc(11.5*var(--u))}
 .who{grid-template-columns:minmax(0,1fr) calc(126*var(--u));gap:calc(10*var(--u));padding:0 0 calc(9*var(--u))}.name{font-size:calc(17*var(--u));border-width:calc(1.8*var(--u))}.name input{font-size:calc(27*var(--u))}.name+p{font-size:calc(9.6*var(--u));margin-top:calc(4*var(--u))}
-.by{font-size:calc(9.6*var(--u))}.by strong{font-size:calc(14*var(--u))}.han{width:calc(46*var(--u));height:calc(46*var(--u));right:0;top:calc(-6*var(--u))}
+.by{font-size:calc(9.6*var(--u))}.by strong{font-size:calc(14*var(--u))}.han{width:calc(46*var(--u));height:calc(46*var(--u));border-width:calc(2.4*var(--u));font-size:calc(13.6*var(--u));padding:calc(.5*var(--u)) 0;right:0;top:calc(-6*var(--u))}
 .ken{grid-template-columns:calc(20*var(--u)) minmax(0,1fr);border-width:calc(1.8*var(--u))}.lb{font-size:calc(10.5*var(--u));letter-spacing:.3em}
-h1 span{display:block;transform:none;margin:0;font-size:calc(64*var(--u));line-height:1.02}h1 .l2{font-size:calc(110*var(--u));line-height:.98}h1 .l3{font-size:calc(59*var(--u))}h1,.h{font-size:calc(66*var(--u));line-height:1.02;padding:calc(6*var(--u)) calc(7*var(--u)) calc(3*var(--u));white-space:nowrap}
+h1>span{transform:none;display:block}h1 span span{display:block;font-size:calc(64*var(--u));line-height:1.02}h1 .l2{font-size:calc(110*var(--u));line-height:.98}h1 .l3{font-size:calc(59*var(--u))}h1,.h{font-size:calc(66*var(--u));line-height:1.02;padding:calc(6*var(--u)) calc(7*var(--u)) calc(3*var(--u));white-space:nowrap}
 .tb{grid-template-columns:1fr calc(48*var(--u)) repeat(5,calc(24*var(--u)))}.tb>*{min-height:calc(31*var(--u));padding:0 calc(7*var(--u))}.tb .hd{min-height:calc(15*var(--u));font-size:calc(9*var(--u))}.tb .hd.k{grid-column:span 5;border-right:0}.tb .d:nth-last-child(1){border:0}
 .tb .n{font-size:calc(22*var(--u))}.tb .q{font-size:calc(21*var(--u))}.tb .d{font-size:calc(24*var(--u))}.tb .d.o{display:none}.tb .z{grid-column:1/-1;font-size:calc(12.4*var(--u));min-height:calc(20*var(--u));border-bottom-width:calc(1.4*var(--u))}
 .ft{grid-template-columns:calc(20*var(--u)) minmax(0,1fr);border-top-width:calc(1.8*var(--u))}.ft .pay{font-size:calc(26*var(--u));padding:calc(12*var(--u)) calc(12*var(--u))}.ft .pay{font-size:calc(19.5*var(--u))}.ft .pay svg{left:calc(3*var(--u));top:calc(1*var(--u));width:calc(214*var(--u));height:calc(42*var(--u))}
@@ -62,8 +62,8 @@ h1 span{display:block;transform:none;margin:0;font-size:calc(64*var(--u));line-h
 <div class="top"><span>Gear Bloom　ホームページ制作</span><p class="ttl">見積書</p><p class="date"><b id="d">2026年12月24日</b></p></div>
 <div class="who"><div><label class="name"><input placeholder="お店の名前" aria-label="お店の名前" maxlength="16">様</label><p>下記のとおり、お見積り申しあげます。（お店の名前を、書いてみてください）</p></div>
 <div class="by"><strong>ギアブルーム</strong>長崎県　担当 野﨑大雅<br>平日の夜と、土日に承ります
-<svg class="han" viewBox="0 0 96 96" fill="none" stroke="currentColor"><rect x="3" y="3" width="90" height="90" stroke-width="4.6"/><g fill="currentColor" stroke="none" font-family="L" font-size="31" text-anchor="middle"><text x="69" y="34">ギ</text><text x="69" y="60">ア</text><text x="69" y="86">印</text><text x="28" y="27" font-size="22">ブ</text><text x="28" y="47" font-size="22">ル</text><text x="28" y="67" font-size="22">ー</text><text x="28" y="87" font-size="22">ム</text></g></svg></div></div>
-<div class="f"><div class="ken"><span class="lb">件名</span><h1><span class="l1">長崎のお店を、</span><span class="l2">そのまま</span><span class="l3">ホームページに。</span></h1></div>
+<span class="han" aria-hidden="true">ギアブ<br>ルーム<br>之印</span></div></div>
+<div class="f"><div class="ken"><span class="lb">件名</span><h1><span><span class="l1">長崎のお店を、</span><span class="l2">そのまま</span><span class="l3">ホームページに。</span></span></h1></div>
 <div class="tb">
 <span class="hd">品名</span><span class="hd">数量</span><span class="hd k">金額</span><span class="hd pc">摘要</span>
 <span class="n">ホームページ</span><span class="q">1<small>式</small></span><span class="d o m"></span><span class="d">2</span><span class="d m">0</span><span class="d">0</span><span class="d">0</span><span class="d m">0</span><span class="z">数ページで、この金額から。増えても8万円ほどまで。</span>
