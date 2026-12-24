@@ -1,10 +1,10 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>案1｜Gear Bloom</title>
 <style>
-@font-face{font-family:M;src:url(f/a1-nk.woff2?1798125281);unicode-range:U+3400-9FFF,U+F900-FAFF,U+3005;ascent-override:88%;descent-override:12%;line-gap-override:0%}
-@font-face{font-family:M;src:url(f/a1-gk.woff2?1798125281);unicode-range:U+3000-3004,U+3006-30FF,U+FF01-FF60,U+2026;ascent-override:88%;descent-override:12%;line-gap-override:0%}
-@font-face{font-family:M;src:url(f/a1-nkl.woff2?1798125281);unicode-range:U+20-7E,U+A5;ascent-override:88%;descent-override:12%;line-gap-override:0%}
-@font-face{font-family:G;src:url(f/a1-ug.woff2?1798125281);unicode-range:U+3000-FFFF}@font-face{font-family:G;src:url(f/a1-ugl.woff2?1798125281);unicode-range:U+20-FF}
-@font-face{font-family:G;font-weight:700;src:url(f/a1-ugb.woff2?1798125281);unicode-range:U+3000-FFFF}@font-face{font-family:G;font-weight:700;src:url(f/a1-ugbl.woff2?1798125281);unicode-range:U+20-FF}
+@font-face{font-family:M;src:url(f/a1-nk.woff2?1798125783);unicode-range:U+3400-9FFF,U+F900-FAFF,U+3005;ascent-override:88%;descent-override:12%;line-gap-override:0%}
+@font-face{font-family:M;src:url(f/a1-gk.woff2?1798125783);unicode-range:U+3000-3004,U+3006-30FF,U+FF01-FF60,U+2026;ascent-override:88%;descent-override:12%;line-gap-override:0%}
+@font-face{font-family:M;src:url(f/a1-nkl.woff2?1798125783);unicode-range:U+20-7E,U+A5;ascent-override:88%;descent-override:12%;line-gap-override:0%}
+@font-face{font-family:G;src:url(f/a1-ug.woff2?1798125783);unicode-range:U+3000-FFFF}@font-face{font-family:G;src:url(f/a1-ugl.woff2?1798125783);unicode-range:U+20-FF}
+@font-face{font-family:G;font-weight:700;src:url(f/a1-ugb.woff2?1798125783);unicode-range:U+3000-FFFF}@font-face{font-family:G;font-weight:700;src:url(f/a1-ugbl.woff2?1798125783);unicode-range:U+20-FF}
 :root{--y:#F7C325;--b:#2A120A;--w:#fff;--u:calc(100cqw/1440)}
 *{margin:0;padding:0;box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{background:var(--y);color:var(--b);font-family:G,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}
 .sheet{position:relative;width:100%;overflow:hidden}
@@ -14,71 +14,74 @@
 .p{position:absolute;left:calc(var(--x)*var(--u));top:calc(var(--t)*var(--u));width:calc(var(--w1)*var(--u));font-size:calc(var(--s)*var(--u));line-height:var(--l,1.6)}
 .bx{position:absolute;left:calc(var(--x)*var(--u));top:calc(var(--t)*var(--u));width:calc(var(--w1)*var(--u));height:calc(var(--h)*var(--u));background:var(--c,var(--b))}
 .bx img{width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block}
-.t i{font-style:normal;text-orientation:upright;letter-spacing:-.06em}.yl{color:var(--y)}.sp{display:none}
+.t i{font-style:normal;text-orientation:upright;letter-spacing:-.06em}.lg{width:1.5em;height:1.5em;vertical-align:-.42em;margin-right:.35em}.yl{color:var(--y)}.sp{display:none}
 #one{height:calc(900*var(--u))}#two{height:calc(970*var(--u));background:#fff}
 .man{position:absolute;left:calc(var(--x)*var(--u));top:calc(var(--t)*var(--u));width:calc(var(--w1)*var(--u))}
-@media(max-width:700px){:root{--u:calc(100cqw/390)}.pc{display:none}.sp{display:block}#one{height:calc(752*var(--u))}#two{height:calc(900*var(--u))}}
+@media(max-width:700px){:root{--u:calc(100cqw/390)}.pc{display:none}.sp{display:block}#one{height:calc(752*var(--u))}#two{height:calc(1016*var(--u))}}
 @media(prefers-reduced-motion:no-preference){
 @keyframes pon{from{opacity:0;transform:scale(1.35)}60%{opacity:1}to{opacity:1;transform:none}}
 @keyframes up{from{transform:translateY(103%)}to{transform:none}}@keyframes sl{from{transform:translateX(-100%)}to{transform:none}}@keyframes fd{from{opacity:0}}
 #one h1 .t,#one>span .t{animation:pon .26s cubic-bezier(.2,.9,.3,1) both;animation-delay:calc(var(--i)*.07s)}
 #one img.man{animation:up .75s cubic-bezier(.16,.9,.25,1) .62s both}#one .bx{animation:sl .5s cubic-bezier(.6,0,.1,1) .5s both}#one .yl,#one p.v{animation:fd .4s 1.15s both}}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #pg{container-type:inline-size}</style></head><body><div id="pg">
 <header class="sheet" id="one">
 <h1 aria-label="長崎のお店を、そのままホームページに。">
 <span aria-hidden="true" class="pc">
 <span class="t" style="--i:0;--x:6;--t:62;--s:344">長</span><span class="t" style="--i:1;--x:334;--t:62;--s:344">崎</span>
-<span class="t" style="--i:2;--x:668;--t:222;--s:172">の</span><span class="t" style="--i:3;--x:810;--t:222;--s:172">お</span>
-<span class="t" style="--i:4;--x:966;--t:28;--s:352">店</span><span class="t" style="--i:5;--x:1300;--t:236;--s:134">を</span>
+<span class="t" style="--i:2;--x:660;--t:224;--s:168">の</span><span class="t" style="--i:3;--x:818;--t:222;--s:168">お</span>
+<span class="t" style="--i:4;--x:966;--t:28;--s:352">店</span><span class="t" style="--i:5;--x:1290;--t:214;--s:150">を</span>
 <span class="t" style="--i:6;--x:4;--t:398;--s:232">そ</span><span class="t" style="--i:7;--x:212;--t:404;--s:226">の</span><span class="t" style="--i:8;--x:432;--t:396;--s:234">ま</span><span class="t" style="--i:0;--x:640;--t:396;--s:234">ま</span>
 <span class="t" style="--i:1;--x:8;--t:626;--s:126;letter-spacing:-.1em">ホームページに。</span>
 </span></h1>
-<div class="bx pc" style="--x:0;--t:770;--w1:1440;--h:130"></div>
-<img class="man pc" src="i/man.webp?1798125281" alt="Gear Bloomをひとりでやっている野﨑大雅。両手で顔のまわりに枠をつくっている" style="--x:884;--t:314;--w1:452">
+<div class="bx pc" style="--x:0;--t:770;--w1:868;--h:130"></div>
+<img class="man pc" src="i/man.webp?1798125783" alt="Gear Bloomをひとりでやっている野﨑大雅。両手で顔のまわりに枠をつくっている" style="--x:884;--t:314;--w1:452">
 <nav class="pc">
-<a class="p" style="--x:20;--t:18;--s:17;--w1:300;--l:1.2;font-weight:700" href="#">Gear Bloom ギアブルーム</a>
+<a class="p" style="--x:20;--t:18;--s:17;--w1:300;--l:1.2;font-weight:700" href="#"><svg class="lg" viewBox="4 6 136 136" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M70.08,45.39 Q70.96,42.10 71.84,38.80 Q80.00,38.80 88.16,38.80 Q89.04,42.10 89.92,45.39 A36.00,36.00 0 0 1 94.64,47.11 Q98.17,43.62 103.74,41.18 Q110.72,45.58 115.88,52.02 Q113.53,56.89 109.85,59.87 A36.00,36.00 0 0 1 112.36,64.22 Q118.85,63.17 127.13,66.58 Q130.76,74.22 128.94,82.48 Q122.12,85.52 115.80,83.76 A36.00,36.00 0 0 1 114.93,88.71 Q122.13,92.63 126.88,103.63 Q125.77,112.35 117.92,116.30 Q108.71,113.66 105.01,105.90 A36.00,36.00 0 0 1 101.16,109.12 Q104.92,118.20 99.70,132.42 Q93.72,139.44 85.27,135.75 Q78.68,125.98 82.51,115.91 A36.00,36.00 0 0 1 77.49,115.91 Q74.14,126.83 57.66,135.15 Q48.27,137.84 45.49,128.47 Q46.96,114.47 58.84,109.12 A36.00,36.00 0 0 1 54.99,105.90 Q44.08,112.97 23.04,106.92 Q13.14,103.68 18.79,94.92 Q30.62,83.50 45.07,88.71 A36.00,36.00 0 0 1 44.20,83.76 Q29.75,81.91 16.53,60.17 Q9.77,51.27 20.83,49.65 Q39.68,48.36 47.64,64.22 A36.00,36.00 0 0 1 50.15,59.87 Q39.33,47.95 45.00,19.38 Q44.57,7.35 53.78,15.10 Q71.09,27.76 65.36,47.11 A36.00,36.00 0 0 1 70.08,45.39 Z M80.00,80.00 m-13.00,0 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0 Z"/></svg>Gear Bloom ギアブルーム</a>
 <a class="p" style="--x:252;--t:19;--s:14;--w1:500;--l:1.2" href="#">長崎のホームページ屋です。平日の夜と土日に、ひとりでつくっています。</a></nav>
 <p class="t yl pc" style="--x:20;--t:796;--s:46;letter-spacing:-.05em">お支払いは、できあがりを見てから。</p>
-<p class="p yl pc" style="--x:22;--t:856;--s:17;--w1:860;--l:1.3">ひな形には当てはめません。お店にあるものからつくって、数ページなら2万円から。</p>
-<p class="t v pc" style="--x:856;--t:420;--s:23;letter-spacing:.06em">この人が、ぜんぶつくります。</p>
-<a class="t v yl pc" style="--x:1376;--t:388;--s:26;background:var(--b);padding:calc(18*var(--u)) calc(19*var(--u)) calc(16*var(--u));height:calc(512*var(--u));letter-spacing:.04em" href="https://line.me/R/ti/p/@qyw6142f"><i>LINE</i>で相談する（見積もりまで無料）</a>
+<p class="p yl pc" style="--x:22;--t:853;--s:19.5;--w1:850;--l:1.3">ひな形は使いません。お店にあるものからつくって、数ページなら2万円から。</p>
+<p class="t v pc" style="--x:868;--t:398;--s:23;letter-spacing:.06em">この人が、ぜんぶつくります。</p>
+<a class="t v yl pc" style="--x:1376;--t:388;--s:25;background:var(--b);padding:calc(18*var(--u)) calc(19*var(--u)) calc(16*var(--u));height:calc(512*var(--u));letter-spacing:.04em" href="https://line.me/R/ti/p/@qyw6142f"><i>LINE</i>で相談する（見積もりまで無料）</a>
 
 <span aria-hidden="true" class="sp">
 <span class="t" style="--i:2;--x:0;--t:42;--s:200">長</span><span class="t" style="--i:3;--x:190;--t:42;--s:200">崎</span>
-<span class="t" style="--i:4;--x:4;--t:238;--s:84">の</span><span class="t" style="--i:5;--x:78;--t:238;--s:84">お</span><span class="t" style="--i:6;--x:158;--t:222;--s:190">店</span><span class="t" style="--i:7;--x:338;--t:322;--s:58">を</span>
+<span class="t" style="--i:4;--x:4;--t:238;--s:84">の</span><span class="t" style="--i:5;--x:78;--t:238;--s:84">お</span><span class="t" style="--i:6;--x:150;--t:222;--s:190">店</span><span class="t" style="--i:7;--x:326;--t:330;--s:58">を</span>
 <span class="t v" style="--i:8;--x:8;--t:334;--s:76;letter-spacing:-.06em">そのまま</span></span>
-<img class="man sp" src="i/man.webp?1798125281" alt="" style="--x:92;--t:392;--w1:272">
+<img class="man sp" src="i/man.webp?1798125783" alt="" style="--x:104;--t:396;--w1:252">
 <div class="bx sp" style="--x:0;--t:628;--w1:390;--h:124"></div>
 <span aria-hidden="true" class="t yl sp" style="--x:6;--t:636;--s:54;letter-spacing:-.13em">ホームページに。</span>
 <p class="t yl sp" style="--x:10;--t:698;--s:22.4;letter-spacing:-.03em">お支払いは、できあがりを見てから。</p>
 <p class="p yl sp" style="--x:11;--t:725;--s:11.4;--w1:370;--l:1.3">お店にあるものからつくって、数ページなら2万円から。</p>
-<a class="p sp" style="--x:10;--t:12;--s:14;--w1:200;--l:1.2;font-weight:700" href="#">Gear Bloom ギアブルーム</a>
+<a class="p sp" style="--x:10;--t:12;--s:14;--w1:200;--l:1.2;font-weight:700" href="#"><svg class="lg" viewBox="4 6 136 136" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M70.08,45.39 Q70.96,42.10 71.84,38.80 Q80.00,38.80 88.16,38.80 Q89.04,42.10 89.92,45.39 A36.00,36.00 0 0 1 94.64,47.11 Q98.17,43.62 103.74,41.18 Q110.72,45.58 115.88,52.02 Q113.53,56.89 109.85,59.87 A36.00,36.00 0 0 1 112.36,64.22 Q118.85,63.17 127.13,66.58 Q130.76,74.22 128.94,82.48 Q122.12,85.52 115.80,83.76 A36.00,36.00 0 0 1 114.93,88.71 Q122.13,92.63 126.88,103.63 Q125.77,112.35 117.92,116.30 Q108.71,113.66 105.01,105.90 A36.00,36.00 0 0 1 101.16,109.12 Q104.92,118.20 99.70,132.42 Q93.72,139.44 85.27,135.75 Q78.68,125.98 82.51,115.91 A36.00,36.00 0 0 1 77.49,115.91 Q74.14,126.83 57.66,135.15 Q48.27,137.84 45.49,128.47 Q46.96,114.47 58.84,109.12 A36.00,36.00 0 0 1 54.99,105.90 Q44.08,112.97 23.04,106.92 Q13.14,103.68 18.79,94.92 Q30.62,83.50 45.07,88.71 A36.00,36.00 0 0 1 44.20,83.76 Q29.75,81.91 16.53,60.17 Q9.77,51.27 20.83,49.65 Q39.68,48.36 47.64,64.22 A36.00,36.00 0 0 1 50.15,59.87 Q39.33,47.95 45.00,19.38 Q44.57,7.35 53.78,15.10 Q71.09,27.76 65.36,47.11 A36.00,36.00 0 0 1 70.08,45.39 Z M80.00,80.00 m-13.00,0 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0 Z"/></svg>Gear Bloom ギアブルーム</a>
 <a class="p sp" style="--x:232;--t:13;--s:12;--w1:150;--l:1.2;text-align:right;text-decoration:underline;text-underline-offset:.3em" href="https://line.me/R/ti/p/@qyw6142f">LINEで相談する</a>
 </header>
 <section class="sheet" id="two">
+<h2 class="vh">ひな形のかわりに使うもの</h2>
 <div class="pc">
-<h2 class="t" style="--x:14;--t:20;--s:90;letter-spacing:-.075em">ひな形のかわりに、ぜんぶ使います。</h2>
-<span class="t" style="--x:14;--t:128;--s:262;letter-spacing:-.03em">看板</span>
-<p class="p" style="--x:22;--t:396;--s:15;--w1:250">字の形と色を、そのまま見出しに。</p>
-<div class="bx" style="--x:540;--t:146;--w1:300;--h:268;--c:#fff"><img src="i/sc-sign.webp?1798125281" alt="見本：看板屋さんのサイト"></div>
-<span class="t" style="--x:852;--t:128;--s:290;letter-spacing:-.03em">値札</span>
-<p class="p" style="--x:864;--t:420;--s:15;--w1:560">手書きの数字を写真に撮って、料金のページに。</p>
-<span class="t" style="--x:12;--t:438;--s:196;letter-spacing:-.05em">品書き</span>
-<p class="p" style="--x:22;--t:640;--s:15;--w1:540">ぜんぶ打ち直して、スマホで読める大きさに。</p>
-<div class="bx" style="--x:588;--t:462;--w1:64;--h:478;--c:var(--y)"></div><span class="t v" style="--x:598;--t:476;--s:44;letter-spacing:-.02em">常連さんの、いつもの。</span>
-<span class="t" style="--x:660;--t:452;--s:262;letter-spacing:-.06em">のれん</span>
-<p class="p" style="--x:1108;--t:700;--s:15;--w1:320;text-align:right">染めの色を測って、ページの地の色に。</p>
-<span class="t" style="--x:14;--t:684;--s:112;letter-spacing:-.05em">先代の写真</span>
-<p class="p" style="--x:22;--t:806;--s:15;--w1:540">傷も折り目もそのまま、お店の年表のいちばん上に。</p>
-<div class="bx" style="--x:20;--t:842;--w1:268;--h:118;--c:#fff"><img src="i/sc-bonsai.webp?1798125281" alt="見本：盆栽園のサイト"></div><div class="bx" style="--x:298;--t:842;--w1:280;--h:118;--c:#fff"><img src="i/sc-trattoria.webp?1798125281" alt="見本：食堂のサイト"></div>
-<span class="t" style="--x:664;--t:732;--s:196;letter-spacing:-.05em">手ぬぐい</span>
+<span class="t" style="--x:-4;--t:26;--s:446;letter-spacing:-.045em">看板</span>
+<p class="p" style="--x:24;--t:492;--s:17;--w1:420">まず、これを撮らせてください。字の形と色をもらって、ページの見出しをつくります。</p>
+<span class="t" style="--x:862;--t:44;--s:186;letter-spacing:-.05em">値札</span><span class="t" style="--x:1226;--t:44;--s:62;line-height:1.02">手書き<br>なら、<br>なおさら</span>
+<span class="t" style="--x:864;--t:248;--s:112;letter-spacing:-.06em">レジ横の貼り紙</span>
+<p class="p" style="--x:868;--t:372;--s:17;--w1:540">「売り切れたら閉めます」みたいな一枚が、いちばんお店らしかったりします。</p>
+<div class="bx" style="--x:868;--t:436;--w1:300;--h:316;--c:#fff"><img src="i/sc-sign.webp?1798125783" style="object-position:50% 5.6%" alt="看板の字からつくった見本のサイト"></div><p class="p" style="--x:1182;--t:704;--s:14;--w1:220;--l:1.5">看板の字からつくった、<br>見本のサイト</p>
+<span class="t v" style="--x:1196;--t:432;--s:88;letter-spacing:-.05em">品書き</span><span class="t v" style="--x:1300;--t:430;--s:44;letter-spacing:-.02em">紙のままで送る</span>
+<span class="t" style="--x:20;--t:586;--s:96;letter-spacing:-.06em">電停からの道順</span>
+<p class="p" style="--x:24;--t:694;--s:17;--w1:640">「降りて右の坂をのぼる」まで書きます。地図だけでは、たどりつけないので。</p>
+<div class="bx" style="--x:0;--t:772;--w1:1440;--h:198;--c:var(--y)"></div>
+<span class="t" style="--x:18;--t:796;--s:152;letter-spacing:-.06em">店主の口ぐせ</span>
+<p class="p" style="--x:900;--t:812;--s:21;--w1:520;--l:1.75;font-weight:700">ひな形のかわりに使うのは、こういうものです。どのお店にも、もうあります。<a href="https://line.me/R/ti/p/@qyw6142f" style="text-decoration:underline;text-underline-offset:.3em">写真に撮って、LINEで送ってみてください</a></p>
 </div>
 <div class="sp">
-<h2 class="t" style="--x:8;--t:16;--s:42;letter-spacing:-.07em;line-height:1.08">ひな形のかわりに、<br>ぜんぶ使います。</h2>
-<span class="t" style="--x:4;--t:112;--s:192;letter-spacing:-.03em">看板</span><p class="p" style="--x:10;--t:306;--s:12.5;--w1:360">字の形と色を、そのまま見出しに。</p>
-<span class="t v" style="--x:8;--t:336;--s:104;letter-spacing:-.05em">品書き</span><div class="bx" style="--x:122;--t:342;--w1:258;--h:150;--c:#fff"><img src="i/sc-sign.webp?1798125281" alt=""></div>
-<span class="t" style="--x:118;--t:492;--s:134;letter-spacing:-.03em">値札</span><p class="p" style="--x:124;--t:628;--s:12.5;--w1:256">手書きの数字を撮って、料金のページに。</p>
-<span class="t" style="--x:2;--t:654;--s:131;letter-spacing:-.05em">のれん</span><p class="p" style="--x:10;--t:792;--s:12.5;--w1:360">染めの色を測って、ページの地の色に。</p>
-<span class="t" style="--x:4;--t:814;--s:80;letter-spacing:-.05em">先代の写真</span>
+<span class="t" style="--x:-2;--t:14;--s:202;letter-spacing:-.045em">看板</span>
+<p class="p" style="--x:12;--t:222;--s:13.5;--w1:360">まず、これを撮らせてください。字の形と色をもらって、ページの見出しをつくります。</p>
+<span class="t" style="--x:8;--t:284;--s:118;letter-spacing:-.05em">値札</span><span class="t" style="--x:240;--t:288;--s:36;line-height:1.04">手書き<br>なら、<br>なおさら</span>
+<span class="t" style="--x:10;--t:420;--s:56;letter-spacing:-.075em">レジ横の貼り紙</span>
+<p class="p" style="--x:12;--t:482;--s:13.5;--w1:364">「売り切れたら閉めます」みたいな一枚が、いちばんお店らしかったりします。</p>
+<div class="bx" style="--x:0;--t:548;--w1:246;--h:262;--c:#fff"><img src="i/sc-sign.webp?1798125783" style="object-position:50% 5.6%" alt=""></div>
+<span class="t v" style="--x:262;--t:548;--s:62;letter-spacing:-.04em">品書き</span><span class="t v" style="--x:338;--t:550;--s:31">紙のままで送る</span><p class="p" style="--x:256;--t:778;--s:10.5;--w1:130;--l:1.4">左は、看板の字から<br>つくった見本のサイト</p>
+<div class="bx" style="--x:0;--t:826;--w1:390;--h:190;--c:var(--y)"></div>
+<span class="t" style="--x:8;--t:842;--s:64;letter-spacing:-.065em">店主の口ぐせ</span>
+<p class="p" style="--x:12;--t:914;--s:14;--w1:364;--l:1.7;font-weight:700">ひな形のかわりに使うのは、こういうものです。どのお店にも、もうあります。</p>
 </div>
 </section></div></body></html>

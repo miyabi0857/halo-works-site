@@ -1,8 +1,8 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>案3｜Gear Bloom</title>
 <style>
-@font-face{font-family:S;font-weight:800;src:url(f/a3-sm8.woff2?1798125285);unicode-range:U+3000-FFFF}@font-face{font-family:S;font-weight:800;src:url(f/a3-sm8l.woff2?1798125285);unicode-range:U+20-FF}
-@font-face{font-family:S;font-weight:500;src:url(f/a3-sm5.woff2?1798125285);unicode-range:U+3000-FFFF}@font-face{font-family:S;font-weight:500;src:url(f/a3-sm5l.woff2?1798125285);unicode-range:U+20-FF}
-@font-face{font-family:G;src:url(f/a3-ug.woff2?1798125285);unicode-range:U+3000-FFFF}@font-face{font-family:G;src:url(f/a3-ugl.woff2?1798125285);unicode-range:U+20-FF}
+@font-face{font-family:S;font-weight:800;src:url(f/a3-sm8.woff2?1798125787);unicode-range:U+3000-FFFF}@font-face{font-family:S;font-weight:800;src:url(f/a3-sm8l.woff2?1798125787);unicode-range:U+20-FF}
+@font-face{font-family:S;font-weight:500;src:url(f/a3-sm5.woff2?1798125787);unicode-range:U+3000-FFFF}@font-face{font-family:S;font-weight:500;src:url(f/a3-sm5l.woff2?1798125787);unicode-range:U+20-FF}
+@font-face{font-family:G;src:url(f/a3-ug.woff2?1798125787);unicode-range:U+3000-FFFF}@font-face{font-family:G;src:url(f/a3-ugl.woff2?1798125787);unicode-range:U+20-FF}
 :root{--k:#17181b;--r:#cf2f1c;--hg:579;--u:calc(100cqw/1440)}
 *{margin:0;padding:0;box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{background:#e9eaea;color:var(--k);font-family:S,serif;font-weight:500;overflow-x:hidden}a{color:inherit;text-decoration:none}#pg{container-type:inline-size}
 .sp{display:none}
@@ -13,35 +13,36 @@
 h1,h1+p{position:absolute;left:0;width:100%;font-weight:800;color:#16161a;mix-blend-mode:multiply}
 .r{position:absolute;left:calc(var(--x)*var(--u));top:calc(var(--t)*var(--u));font-size:calc(var(--s)*var(--u));line-height:1;white-space:nowrap}
 .g{font-family:G;font-weight:400}
-.nav{position:absolute;z-index:2;left:calc(70*var(--u));right:calc(70*var(--u));top:calc(26*var(--u));display:flex;gap:calc(34*var(--u));font-size:calc(17*var(--u));font-weight:800;align-items:baseline}.nav a:last-child{margin-left:auto;color:var(--r);border-bottom:calc(1.6*var(--u)) solid}
-.nav span{font-weight:500;font-size:calc(14.5*var(--u))}
+.nav{position:absolute;z-index:2;left:calc(70*var(--u));right:calc(70*var(--u));top:calc(26*var(--u));display:flex;gap:calc(34*var(--u));font-size:calc(19*var(--u));font-weight:800;align-items:baseline}.nav a:last-child{margin-left:auto;color:var(--r);border-bottom:calc(1.6*var(--u)) solid}
+.lg{width:1.55em;height:1.55em;vertical-align:-.44em;margin-right:.4em}.nav span{font-weight:500;font-size:calc(14.5*var(--u))}
 /* 2枚目：縦組みの紙面 */
 #two{background:#f7f7f6;padding:calc(64*var(--u)) calc(70*var(--u)) calc(70*var(--u))}
 .men{display:grid;direction:rtl;grid-template-columns:calc(262*var(--u)) 1fr calc(372*var(--u));grid-template-rows:calc(388*var(--u)) calc(388*var(--u));column-gap:calc(34*var(--u));border-top:calc(5*var(--u)) solid var(--k)}
 .men>*{direction:ltr}
 .men h2{grid-row:1/3;writing-mode:vertical-rl;font-weight:800;font-size:calc(75*var(--u));line-height:1.5;padding-top:calc(22*var(--u));letter-spacing:-.02em;white-space:nowrap}
-.dan{writing-mode:vertical-rl;font-size:calc(19.5*var(--u));line-height:2;text-align:justify;padding:calc(20*var(--u)) 0;height:100%;overflow:hidden}.dan p{text-indent:1em}.dan+.dan{border-top:calc(1*var(--u)) solid var(--k)}.dan b{font-weight:800;font-size:1.32em}
+.men h2 b{font-weight:800;letter-spacing:-.42em}
+.dan{writing-mode:vertical-rl;font-size:calc(19.5*var(--u));line-height:2;text-align:justify;padding:calc(19*var(--u)) 0 calc(18*var(--u));height:100%;overflow:hidden;line-break:strict;text-wrap:pretty}.dan p{text-indent:1em}.dan+.dan{border-top:calc(1*var(--u)) solid var(--k)}.dan b{font-weight:800;text-emphasis:filled sesame;-webkit-text-emphasis:filled sesame}
 .lf{grid-row:1/3;grid-column:3;border-right:calc(1*var(--u)) solid var(--k);display:flex;flex-direction:column;padding-right:calc(34*var(--u))}
-.lf img{width:100%;height:calc(418*var(--u));object-fit:cover;object-position:50% 12%;display:block;margin-top:calc(20*var(--u))}.lf small{font:400 calc(13*var(--u))/1.6 G;margin-top:calc(8*var(--u))}
+.lf img{width:100%;height:calc(452*var(--u));object-fit:cover;object-position:46% 0;display:block;margin-top:calc(16*var(--u))}.lf small{font-size:calc(14.5*var(--u));line-height:1.6;border-top:calc(1*var(--u)) solid var(--k);padding-top:calc(8*var(--u))}
 .ne{margin-top:auto;border-top:calc(1*var(--u)) solid var(--k);padding-top:calc(12*var(--u));display:flex;align-items:baseline;font-weight:800;white-space:nowrap}.ne i{font-style:normal;font-size:calc(166*var(--u));line-height:.92;letter-spacing:-.05em}.ne em{font-style:normal;font-size:calc(70*var(--u))}.ne u{text-decoration:none;font-size:calc(26*var(--u));margin-left:.4em}
 .lf p{font-size:calc(15*var(--u));line-height:1.75}
 @media(max-width:700px){:root{--u:calc(100cqw/390);--hg:501}.pc{display:none}.sp{display:block}#one{height:calc(752*var(--u))}
 .nav{left:calc(20*var(--u));right:calc(20*var(--u));top:calc(15*var(--u));font-size:calc(14*var(--u))}.nav span{display:none}
 #two{padding:calc(34*var(--u)) calc(20*var(--u))}.men{display:block;border-top-width:calc(3*var(--u))}.men h2{font-size:calc(47*var(--u));height:calc(560*var(--u));margin:0 0 calc(14*var(--u)) auto;padding-top:calc(16*var(--u));float:right;line-height:1.42}
-.dan{font-size:calc(15*var(--u));line-height:1.92;height:calc(402*var(--u));padding:calc(14*var(--u)) 0;border-top:calc(1*var(--u)) solid var(--k);clear:both}
-.lf{border:0;padding:0}.lf img{height:calc(330*var(--u))}.lf small{font-size:calc(11*var(--u))}.ne i{font-size:calc(150*var(--u))}.lf p{font-size:calc(13.5*var(--u))}}
+.dan{font-size:calc(15*var(--u));line-height:1.92;padding:calc(15*var(--u)) 0;height:calc(405*var(--u));padding:calc(14*var(--u)) 0;border-top:calc(1*var(--u)) solid var(--k);clear:both}
+.men{position:relative}.dan{width:100%}.lf{border:0;padding:calc(14*var(--u)) 0 0;border-top:calc(1*var(--u)) solid var(--k)}.lf img{position:absolute;left:calc(-14*var(--u));top:calc(222*var(--u));width:calc(228*var(--u));height:calc(352*var(--u));margin:0;object-position:44% 0}.lf small{border:0;padding:0;font-size:calc(12.5*var(--u))}.ne i{font-size:calc(150*var(--u))}.lf p{font-size:calc(13.5*var(--u))}}
 /* 刷った紙が、版からめくれ上がる */
 @media(prefers-reduced-motion:no-preference){@keyframes me{from{transform:translateY(calc(420*var(--u)))}to{transform:none}}#one .kami{animation:me 1.25s cubic-bezier(.62,.02,.18,1) .35s both}}</style></head><body><div id="pg">
-<header id="one"><picture><source media="(max-width:700px)" srcset="i/han-sp.jpg?1798125285"><img src="i/han-pc.jpg?1798125285" alt="同じ文章を、鉛の活字で組んだ版。文字は鏡のように裏返っている"></picture>
-<nav class="nav"><a href="#">Gear Bloom ギアブルーム</a><span>長崎でホームページをつくっています</span><a href="https://line.me/R/ti/p/@qyw6142f">LINEで相談する</a></nav>
-<div class="kami"><picture aria-hidden="true"><source media="(max-width:700px)" srcset="i/han-sp.jpg?1798125285"><img src="i/han-pc.jpg?1798125285" alt=""></picture><h1 aria-label="長崎のお店を、そのままホームページに。"><span aria-hidden="true"><span class="pc"><span class="r" style="--x:69.9;--t:80;--s:185.7">長崎のお店を、</span><span class="r" style="--x:69.9;--t:282;--s:108.35">そのままホームページに。</span></span>
+<header id="one"><picture><source media="(max-width:700px)" srcset="i/han-sp.jpg?1798125787"><img src="i/han-pc.jpg?1798125787" alt="同じ文章を、鉛の活字で組んだ版。文字は鏡のように裏返っている"></picture>
+<nav class="nav"><a href="#"><svg class="lg" viewBox="4 6 136 136" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M70.08,45.39 Q70.96,42.10 71.84,38.80 Q80.00,38.80 88.16,38.80 Q89.04,42.10 89.92,45.39 A36.00,36.00 0 0 1 94.64,47.11 Q98.17,43.62 103.74,41.18 Q110.72,45.58 115.88,52.02 Q113.53,56.89 109.85,59.87 A36.00,36.00 0 0 1 112.36,64.22 Q118.85,63.17 127.13,66.58 Q130.76,74.22 128.94,82.48 Q122.12,85.52 115.80,83.76 A36.00,36.00 0 0 1 114.93,88.71 Q122.13,92.63 126.88,103.63 Q125.77,112.35 117.92,116.30 Q108.71,113.66 105.01,105.90 A36.00,36.00 0 0 1 101.16,109.12 Q104.92,118.20 99.70,132.42 Q93.72,139.44 85.27,135.75 Q78.68,125.98 82.51,115.91 A36.00,36.00 0 0 1 77.49,115.91 Q74.14,126.83 57.66,135.15 Q48.27,137.84 45.49,128.47 Q46.96,114.47 58.84,109.12 A36.00,36.00 0 0 1 54.99,105.90 Q44.08,112.97 23.04,106.92 Q13.14,103.68 18.79,94.92 Q30.62,83.50 45.07,88.71 A36.00,36.00 0 0 1 44.20,83.76 Q29.75,81.91 16.53,60.17 Q9.77,51.27 20.83,49.65 Q39.68,48.36 47.64,64.22 A36.00,36.00 0 0 1 50.15,59.87 Q39.33,47.95 45.00,19.38 Q44.57,7.35 53.78,15.10 Q71.09,27.76 65.36,47.11 A36.00,36.00 0 0 1 70.08,45.39 Z M80.00,80.00 m-13.00,0 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0 Z"/></svg>Gear Bloom ギアブルーム</a><span>長崎でホームページをつくっています</span><a href="https://line.me/R/ti/p/@qyw6142f">LINEで相談する</a></nav>
+<div class="kami"><picture aria-hidden="true"><source media="(max-width:700px)" srcset="i/han-sp.jpg?1798125787"><img src="i/han-pc.jpg?1798125787" alt=""></picture><h1 aria-label="長崎のお店を、そのままホームページに。"><span aria-hidden="true"><span class="pc"><span class="r" style="--x:69.9;--t:80;--s:185.7">長崎のお店を、</span><span class="r" style="--x:69.9;--t:282;--s:108.35">そのままホームページに。</span></span>
 <span class="sp"><span class="r" style="--x:20;--t:48;--s:116.7">長崎の</span><span class="r" style="--x:20;--t:172;--s:87.5">お店を、</span><span class="r" style="--x:20;--t:266;--s:87.5">そのまま</span><span class="r" style="--x:20;--t:360;--s:43.75">ホームページに。</span></span></span></h1>
-<p><span class="r pc" style="--x:69.9;--t:412;--s:35.14">ひな形を使わず、お店にあるものからつくります。お支払いは、完成を見てから。</span><span class="r sp" style="--x:20;--t:414;--s:15.2">ひな形を使わず、お店にあるものからつくります。</span><span class="r sp" style="--x:20;--t:438;--s:25">お支払いは、完成を見てから。</span></p></div>
+<p><span class="r pc" style="--x:69.9;--t:418;--s:35.14">ひな形を使わず、お店にあるものからつくります。お支払いは、完成を見てから。</span><span class="r sp" style="--x:20;--t:414;--s:15.2">ひな形を使わず、お店にあるものからつくります。</span><span class="r sp" style="--x:20;--t:438;--s:25">お支払いは、完成を見てから。</span></p></div>
 </header>
 <section id="two"><div class="men">
-<h2>お店にあるものを、<br>一つずつ拾って、組む。</h2>
-<div class="dan"><p>明治のはじめ、本木昌造という人が、長崎で鉛の活字をつくりました。日本の活版印刷は、この町から広まっています。</p><p>棚から一文字ずつ拾って、並べて、刷る。ひな形はありません。あるのは、その日に伝えたいことと、棚の中の活字だけでした。</p><p>ホームページも、同じようにつくります。看板の字。値札の数字。壁に貼ってある写真。常連さんに、いつも言うひとこと。お店にあるものを見せてもらって、いるものだけを拾い、順番を決めて組んでいきます。</p></div>
-<div class="dan"><p>組みあがったら、まず見てもらいます。気になるところは直します。直しは二回まで、お金はいただきません。</p><p>これでいい、となってから、<b>はじめてお支払いです。</b>着手金はありません。できあがったページも、写真も、文章も、ぜんぶお店のものです。</p><p>つくるのは、野﨑大雅ひとりです。昼間は企業の人事で、自社のホームページの担当もしています。ご連絡をもらえるのは、平日の夜と土日になります。お急ぎの方には向きません。</p></div>
-<div class="lf"><img src="i/founder-bw.jpg?1798125285" alt="野﨑大雅"><small>つくる人。野﨑大雅</small><div class="ne"><i>2</i><em>万円</em><u>から</u></div><p>数ページのとき。増えても、8万円ほどまで。</p></div>
+<h2>お店にあるものを、<br>一つずつ拾って<b>、</b>組む。</h2>
+<div class="dan"><p>明治のはじめ、長崎の本木昌造が鉛の活字をつくり、日本の活版印刷はこの町から広まりました。活字を組む人は、棚から一文字ずつ拾って並べていきます。だから刷り物は、一枚ごとに顔が違いました。</p><p>ホームページも、その順番でつくっています。先にデザインを選んでもらうのではなく、まず看板や値札、壁に貼った写真を見せてもらいます。そこから使えるものを拾い出して、どれをいちばん大きく見せるかを決めます。</p></div>
+<div class="dan"><p>組みあがったら見ていただいて、気になるところを直します。二回までの直しは、お代に入っています。それでよければ、<b>そこではじめてお支払い</b>です。着手金はいただいていません。ページも写真も文章も、お渡ししたあとはお店のものです。</p><p>つくっているのは野﨑大雅ひとりです。昼は会社の人事にいて、自社のホームページも担当しています。ご連絡ができるのは平日の夜と土日なので、今すぐにというご依頼には、お応えできないことがあります。</p></div>
+<div class="lf"><img src="i/founder-ami.webp?1798125787" alt="野﨑大雅"><small>つくっている人　野﨑大雅</small><div class="ne"><i>2</i><em>万円</em><u>から</u></div><p>数ページのとき。内容が増えても8万円ほど</p></div>
 </div></section>
 </div></body></html>
