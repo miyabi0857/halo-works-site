@@ -28,7 +28,11 @@ main p,main li,main h1,main h2,main h3,main dd,main dt,main small,main summary,m
 .logo{display:inline-flex;align-items:center;gap:.5em;text-decoration:none;font-weight:800;font-size:1.22rem;letter-spacing:-.01em;margin-right:auto}
 .logo svg{width:1.95em;height:1.95em;fill:var(--red);transition:transform .9s var(--ease),fill .5s}.logo:hover svg{transform:rotate(80deg)}
 .hd.lt .logo svg{fill:currentColor}
+/* 3Dの上では、白い札に載せる */
+.hd .logo{margin-left:-.45em;padding:.3em .95em .3em .45em;border-radius:99px}.hd .nav{border-radius:99px}.hd .logo,.hd .nav{transition:background .35s}
+.hd.plate{color:var(--ink)!important}.hd.plate .logo{background:var(--w)}.hd.plate .logo svg{fill:var(--red)}
 .nav{display:flex;gap:clamp(12px,1.8vw,28px)}.nav a{text-decoration:none;font-weight:700;font-size:.95rem;padding:.4em 0;background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .35s var(--ease)}.nav a:hover{background-size:100% 2px}
+@media (min-width:1081px){.nav{padding:.55em 1.3em}.hd.plate .nav{background:var(--w)}}
 .hd-cta{font-size:.95rem;padding:.62em 1.3em}
 .burger{display:none;width:46px;height:46px;border-radius:50%;background:var(--w);color:var(--ink);position:relative}
 .burger i{position:absolute;left:13px;right:13px;height:2.5px;border-radius:2px;background:currentColor;top:18px;transition:.3s var(--ease)}.burger i+i{top:26px}
@@ -56,8 +60,8 @@ main p,main li,main h1,main h2,main h3,main dd,main dt,main small,main summary,m
 .namer{z-index:12;color:var(--ink)}
 .on3d .namer{position:fixed;right:var(--g);bottom:clamp(26px,6vh,64px);width:min(39vw,480px);transition:opacity .35s,transform .5s var(--ease),visibility .35s}
 .on3d .namer:not(.on){opacity:0;transform:translateY(24px);visibility:hidden}
-.namer label{display:block;font-weight:700;font-size:.95rem;margin-bottom:.5em}
-.namer-in{display:flex;align-items:center;background:var(--w);border-radius:16px;box-shadow:0 1px 0 rgba(120,50,30,.18),0 14px 30px -12px rgba(120,50,30,.45);padding:0 18px 0 0}
+.namer{background:var(--w);border-radius:20px;padding:16px 18px 18px;box-shadow:0 1px 0 rgba(120,50,30,.18),0 14px 30px -12px rgba(120,50,30,.45)}.namer label{display:block;font-weight:700;font-size:.95rem;margin-bottom:.6em}
+.namer-in{display:flex;align-items:center;background:#fff;border-radius:12px;box-shadow:inset 0 0 0 2px #d9b3a6;padding:0 16px 0 0}
 .namer input{flex:1;min-width:0;border:0;background:none;padding:.72em .4em .72em .9em;font-weight:800;font-size:1.3rem;outline:0}.namer-in:focus-within{outline:3px solid var(--red);outline-offset:2px}
 .namer input::placeholder,.panel input::placeholder{color:#a58d84;opacity:1}.namer svg{width:24px;flex:none;color:var(--red)}
 .hint{display:none}
@@ -67,7 +71,7 @@ main p,main li,main h1,main h2,main h3,main dd,main dt,main small,main summary,m
 
 /* 4枚の色の面 */
 .cap{padding:clamp(24px,3.4vw,60px)}
-.cap h2{font-weight:800;font-size:clamp(1.85rem,min(4.3vw,8.4vh),4.6rem);line-height:1.2}
+.cap h2{font-weight:800;font-size:clamp(1.85rem,min(3.95vw,8.4vh),4.6rem);line-height:1.22}
 .cap p{margin-top:1em;font-weight:700;font-size:clamp(.98rem,1.35vw,1.22rem);line-height:1.8;max-width:22em}
 .cap-sign{background:var(--w);color:var(--ink)}.cap-photo{background:var(--red);color:#fff}.cap-board{background:var(--board);color:#f4efe4}.cap-door{background:var(--wood);color:var(--ink)}.cap-upd{background:#f5cd84;color:var(--ink)}
 .on3d .cap{position:fixed;z-index:6;top:0;height:100lvh;width:37vw;display:flex;flex-direction:column;justify-content:center;transition:clip-path .75s cubic-bezier(.7,0,.2,1),visibility .75s}
@@ -77,11 +81,12 @@ main p,main li,main h1,main h2,main h3,main dd,main dt,main small,main summary,m
 .on3d .cap h2 span,.on3d .cap p,.on3d .say h2 span,.on3d .say p{transition:transform .9s var(--ease),opacity .5s;transition-delay:0s}
 .on3d .cap:not(.on) h2 span,.on3d .cap:not(.on) p{transform:translateY(38px);opacity:0}
 .on3d .cap.on h2 span,.on3d .cap.on p{transition-delay:.28s}.on3d .cap.on h2 span+span{transition-delay:.36s}.on3d .cap.on p{transition-delay:.46s}
-.say h2{font-weight:800;line-height:1.16;font-size:clamp(2.6rem,min(7.2vw,13vh),7.6rem)}
-.say i{font-style:normal}.say-night h2{font-size:clamp(1.9rem,min(4.1vw,8.2vh),4.5rem);line-height:1.26}.say-night i{display:block}.say-next h2{font-size:clamp(2.6rem,min(8.5vw,16vh),9.6rem);white-space:nowrap}
-.on3d .say-next{right:var(--g);top:clamp(76px,10.5vh,120px)}.on3d .say-next p{position:absolute;right:0;top:46vh;width:max-content}.on3d .say-night{left:auto;right:var(--g);width:min(33vw,560px);top:clamp(88px,20vh,220px)}
-.say p{margin-top:1.1em;font-weight:700;font-size:clamp(1rem,1.45vw,1.3rem)}
 .on3d .say{position:fixed;z-index:1;left:var(--g);top:clamp(88px,15vh,170px);color:var(--fg);transition:visibility .5s}
+.say h2{font-weight:800;line-height:1.16;font-size:clamp(2.6rem,min(7.2vw,13vh),7.6rem)}
+.say i{font-style:normal}.say-night h2{font-size:clamp(1.9rem,min(4.1vw,8.2vh),4.5rem);line-height:1.26}.say-night i{display:block}.say-next i{display:block;white-space:nowrap}.say-next h2{font-size:clamp(2.4rem,min(5.7vw,11.4vh),6.6rem);line-height:1.18}
+.on3d .say-next{left:auto;right:var(--g);width:min(33vw,560px);top:clamp(110px,28vh,320px)}.on3d .say-night{left:auto;right:var(--g);width:min(33vw,560px);top:clamp(88px,20vh,220px)}
+.say p{margin-top:1.1em;font-weight:700;font-size:clamp(1rem,1.45vw,1.3rem)}
+
 .on3d .say:not(.on){visibility:hidden}.on3d .say:not(.on) h2 span,.on3d .say:not(.on) p{opacity:0;transform:translateY(30px)}
 .on3d .say.on h2 span+span{transition-delay:.1s}.on3d .say.on h2 span+span+span{transition-delay:.18s}.on3d .say.on p{transition-delay:.22s}
 /* 3Dが使えないとき */
@@ -89,7 +94,7 @@ html:not(.on3d) .story{padding:96px var(--g) 40px;display:grid;gap:28px;max-widt
 
 /* 中身 */
 main>section:not(.story):not(.contact){position:relative;z-index:10}
-.edit{background:var(--w);padding:clamp(90px,14vh,170px) var(--g) clamp(80px,12vh,150px)}
+.on3d .edit{position:relative;z-index:7;margin-top:-52lvh}.edit{background:var(--w);padding:clamp(90px,14vh,170px) var(--g) clamp(80px,12vh,150px)}
 .edit-in{max-width:1360px;margin:auto;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(30px,6vw,110px);align-items:center}
 .edit .lead{margin:1.4em 0 2em}
 .panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px;max-width:640px;border-top:2px solid var(--ink);padding-top:24px}
@@ -201,7 +206,7 @@ html:not(.on3d) .contact .still{margin:0 auto;max-width:1100px}
  .on3d .hint{display:none}.on3d .load{left:50vw;top:64vh}
  .on3d .cap{width:auto;left:0;right:0;top:58lvh;height:auto;bottom:auto;min-height:42lvh;justify-content:flex-start;padding:28px var(--g) 40px}
  .on3d .cap-r,.on3d .cap-l{clip-path:inset(100% 0 0 0)}.on3d .cap.on{clip-path:inset(0)}.cap h2{font-size:min(9.4vw,5.2svh)}.cap p{margin-top:.7em}
- .on3d .say.say{top:calc(max(14px,env(safe-area-inset-top)) + 64px)}.say h2{font-size:min(14.6vw,9svh)}.say-night h2{font-size:min(8.4vw,5svh)}.say-night i{display:inline}.say-next i{display:block}.say-next h2{font-size:min(14.6vw,9svh)}.on3d .say-next p{position:static}.on3d .say-night{left:var(--g);right:var(--g);width:auto}.say p{margin-top:.8em;line-height:1.7}
+ .on3d .say.say{top:calc(max(14px,env(safe-area-inset-top)) + 64px)}.say h2{font-size:min(14.6vw,9svh)}.say-night h2{font-size:min(8.4vw,5svh)}.say-night i{display:inline}.say-next h2{font-size:min(14.6vw,9svh)}.on3d .say-next,.on3d .say-night{left:var(--g);right:var(--g);width:auto}.say p{margin-top:.8em;line-height:1.7}
  .h{font-size:min(9.2vw,2.9rem)}
  .edit-in{grid-template-columns:minmax(0,1fr);gap:54px}.edit-p{order:-1}.edit-t{display:contents}.edit-t .h{order:-3}.edit-t .lead{order:-2;margin:-36px 0 0}.edit-in{display:flex;flex-direction:column;align-items:stretch}.panel{grid-template-columns:minmax(0,1fr);max-width:none}.edit .note{margin-top:-30px}.f:nth-child(1),.f:nth-child(2){grid-template-columns:minmax(0,1fr)}.chips{grid-column:1}.ph{width:min(74vw,320px)}
  .f input{font-size:16px}.namer input{font-size:18px}
