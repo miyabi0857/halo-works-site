@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><body style="margin:0;background:#888;display:flex;gap:10px;align-items:flex-start"><script>
+const q=new URLSearchParams(location.search),u=q.get('u'),w=+q.get('w')||390,h=+q.get('h')||844,ys=(q.get('y')||'0').split(',').map(Number),far=+q.get('f')||0;
+ys.forEach(y=>{const b=document.createElement('div');b.style.cssText=`width:${w}px;height:${h}px;overflow:hidden;flex:none;background:#fff`;const f=document.createElement('iframe');f.style.cssText=`border:0;display:block;width:${w}px;height:${far||h}px;${far?`margin-top:${-y}px`:''}`;f.src=u;b.append(f);document.body.append(b);
+if(!far)f.onload=()=>{const W=f.contentWindow,D=f.contentDocument;const s=D.createElement('style');s.textContent='::-webkit-scrollbar{display:none}html{scroll-behavior:auto!important}';D.head.append(s);let c=0;const go=()=>{c=Math.min(y,c+90);W.scrollTo(0,c);if(c<y)setTimeout(go,30)};setTimeout(go,900)}});
+</script>
