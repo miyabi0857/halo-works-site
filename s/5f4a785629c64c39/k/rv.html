@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex,nofollow"><title>rv</title><style>body{margin:0;background:#777}</style><body><div id="b"></div><script>
+// キーで決めた組み合わせを開く。1-3=スマホ3画面, q/w/e=PCの1枚目, a/s/d=PCの2枚目
+const P=n=>[390,750,[[n,0],[n,750],[n,1500]]];const S={1:P('a1'),2:P('a2'),3:P('a3'),q:[1440,900,[['a1',0]]],a:[1440,900,[['a1',900]]],w:[1440,900,[['a2',0]]],s:[1440,900,[['a2',900]]],e:[1440,900,[['a3',0]]],d:[1440,900,[['a3',900]]],x:[1440,900,[['a2',1800]]],c:[1440,900,[['a3',1800]]],z:[1440,900,[['a1',1800]]],0:[1920,1080,[['a1',0]]],9:[1920,1080,[['a2',0]]],8:[1920,1080,[['a3',0]]]};
+const r=document.querySelector('#b').attachShadow({mode:'closed'}),b=document.createElement('div');r.append(b);b.style.cssText='display:flex;gap:10px;transform-origin:0 0';
+addEventListener('keydown',e=>{const c=S[e.key];if(!c)return;const[w,h,L]=c;b.innerHTML='';b.style.transform='scale('+Math.min(1.12,innerWidth/(L.length*(w+10)-10),innerHeight/h)+')';for(const[n,y]of L){const f=document.createElement('iframe');f.width=w;f.height=h;f.style.cssText='border:0;background:#fff;flex:none';f.src=n+'.html?'+Date.now();f.onload=()=>setTimeout(()=>f.contentWindow.scrollTo(0,y),500);b.append(f)}});
+</script>
