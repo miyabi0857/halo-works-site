@@ -21,8 +21,8 @@
 <link rel="icon" href="/favicon-32.png" sizes="64x64">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="v2/font/gb-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="v2/style.css?v=141146">
-<link rel="stylesheet" href="v2/sub.css?v=141146">
+<link rel="stylesheet" href="v2/style.css?v=141820">
+<link rel="stylesheet" href="v2/sub.css?v=141820">
 <style>
   /* 手順の番号つきリスト。共通CSSに無いのでこのページだけで定義する */
   .hkp .steps { list-style: none; counter-reset: step; padding: 0; margin: 0; }
@@ -56,15 +56,15 @@
 
   <section class="page-hero">
     <div class="container">
-      <h1>はかどりの使い方</h1>
+      <h1>は<wbr>かどりの<wbr>使い方</h1>
       <p class="lead" style="color:var(--ink-soft); max-width:58ch;">
-        導入から日々の使い方、チームでの共有、バックアップまで。
-        パソコンの操作に不慣れな方でも進められるよう、順を追って説明します。
+        導入から<wbr>日々の<wbr>使い方、<wbr>チームでの<wbr>共有、<wbr>バックアップまで。<wbr>
+        パソコンの<wbr>操作に<wbr>不慣れな<wbr>方でも<wbr>進められるよう、<wbr>順を<wbr>追って<wbr>説明します。<wbr>
       </p>
       <div class="toc">
         <a href="#install">導入する</a>
         <a href="#start">起動する</a>
-        <a href="#basic">タスクを登録する</a>
+        <a href="#basic">タスクを<wbr>登録する</a>
         <a href="#views">4つの見方</a>
         <a href="#team">チームで使う</a>
         <a href="#backup">バックアップ</a>
@@ -78,26 +78,26 @@
       <h2 style="margin-bottom:0.6em;">導入する</h2>
       <ol class="steps">
         <li>
-          <h3>Python を入れる</h3>
-          <p>はかどりを動かすには Python 3.10 以降が必要です。すでに入っている場合はこの手順を飛ばしてください。</p>
-          <p><a href="https://www.python.org/downloads/" target="_blank" rel="noopener">python.org のダウンロードページ</a>
-            から最新版を入れます。<strong>インストール画面の最初に出る「Add Python to PATH」に必ずチェックを入れてください。</strong>
-            ここを入れ忘れると、あとの手順でコマンドが見つからないと言われます。</p>
+          <h3>Python を<wbr>入れる</h3>
+          <p>は<wbr>かどりを<wbr>動かすには<wbr> Python 3.10 以降が<wbr>必要です。<wbr>すでに<wbr>入っている<wbr>場合は<wbr>この<wbr>手順を<wbr>飛ばしてください。</p>
+          <p><a href="https://www.python.org/downloads/" target="_blank" rel="noopener">python.org の<wbr>ダウンロードページ</a>
+            から<wbr>最新版を<wbr>入れます。<strong>インストール画面の<wbr>最初に<wbr>出る<wbr>「Add Python to PATH」に<wbr>必ず<wbr>チェックを<wbr>入れてください。</strong>
+            ここを<wbr>入れ忘れると、<wbr>あとの<wbr>手順で<wbr>コマンドが<wbr>見つからないと<wbr>言われます。</p>
         </li>
         <li>
-          <h3>ファイルを置く</h3>
-          <p>ダウンロードした <code>hakadori-1.0.zip</code> を右クリックして「すべて展開」を選び、
-            好きな場所に置きます。デスクトップでもドキュメントでも構いません。</p>
-          <p>チームで使う場合は、この段階で<strong>共有フォルダに置いてください。</strong>（詳しくは
+          <h3>ファイルを<wbr>置く</h3>
+          <p>ダウンロードした<wbr> <code>hakadori-1.0.zip</code> を<wbr>右クリックして<wbr>「すべて<wbr>展開」を<wbr>選び、<wbr>
+            好きな<wbr>場所に<wbr>置きます。<wbr>デスクトップでも<wbr>ドキュメントでも<wbr>構いません。</p>
+          <p>チームで<wbr>使う<wbr>場合は、<wbr>この<wbr>段階で<strong>共有フォルダに<wbr>置いてください。</strong>（詳しくは
             <a href="#team">チームで使う</a>）</p>
         </li>
         <li>
-          <h3>必要な部品を入れる</h3>
-          <p>展開してできた <code>hakadori</code> フォルダを開き、
-            アドレスバーに <code>cmd</code> と打ち込んで Enter を押します。黒い画面が開くので、
-            次の1行を貼り付けて Enter を押してください。</p>
+          <h3>必要な<wbr>部品を<wbr>入れる</h3>
+          <p>展開して<wbr>できた<wbr> <code>hakadori</code> フォルダを<wbr>開き、<wbr>
+            アドレスバーに<wbr> <code>cmd</code> と<wbr>打ち込んで<wbr> Enter を<wbr>押します。<wbr>黒い<wbr>画面が<wbr>開くので、<wbr>
+            次の<wbr>1行を<wbr>貼り付けて<wbr> Enter を<wbr>押してください。</p>
           <pre class="cmd"><code>pip install -r requirements.txt</code></pre>
-          <p>文字がたくさん流れて止まれば完了です。この作業は最初の1回だけです。</p>
+          <p>文字が<wbr>たくさん<wbr>流れて<wbr>止まれば<wbr>完了です。<wbr>この<wbr>作業は<wbr>最初の<wbr>1回だけです。</p>
         </li>
       </ol>
     </div>
@@ -107,37 +107,37 @@
     <div class="container">
       <h2 style="margin-bottom:0.6em;">起動する</h2>
       <p style="color:var(--ink-soft); max-width:60ch;">
-        フォルダの中にある <strong>「はかどり起動.bat」をダブルクリック</strong>してください。
-        黒い画面が出たあと、自動的にブラウザが開きます。
+        フォルダの<wbr>中に<wbr>ある<wbr> <strong>「は<wbr>かどり<wbr>起動.bat」を<wbr>ダブルクリック</strong>してください。<wbr>
+        黒い<wbr>画面が<wbr>出た<wbr>あと、<wbr>自動的に<wbr>ブラウザが<wbr>開きます。<wbr>
       </p>
       <p style="color:var(--ink-soft); max-width:60ch;">
-        初回は「ユーザーを選択してください」と表示されます。サンプルとして3人分の名前が入っているので、
-        <strong>「新規ユーザー作成」からご自身の名前を登録</strong>してお使いください。
+        初回は<wbr>「ユーザーを<wbr>選択してください」と<wbr>表示されます。<wbr>サンプルと<wbr>して<wbr>3人分の<wbr>名前が<wbr>入っているので、<wbr>
+        <strong>「新規ユーザー作成」から<wbr>ご自身の<wbr>名前を<wbr>登録</strong>してお使いください。<wbr>
       </p>
       <div class="note-box" style="margin-top:20px;">
-        <strong>黒い画面は閉じないでください。</strong>これがはかどり本体です。
-        閉じると画面が動かなくなります。終わるときは、はかどりの画面右上にある
-        <strong>「システム終了」</strong>ボタンを押してください。
+        <strong>黒い<wbr>画面は<wbr>閉じないでください。</strong>これがはかどり本体です。<wbr>
+        閉じると<wbr>画面が<wbr>動かなくなります。<wbr>終わる<wbr>ときは、はかどりの<wbr>画面右上に<wbr>ある<wbr>
+        <strong>「システム終了」</strong>ボタンを<wbr>押してください。<wbr>
       </div>
       <p style="color:var(--ink-soft); margin-top:20px;">
-        最初はサンプルのタスクが数件入っています。使い方を確かめたら、削除してご自身の仕事を登録してください。
+        最初は<wbr>サンプルの<wbr>タスクが<wbr>数件入っています。<wbr>使い方を<wbr>確かめたら、<wbr>削除して<wbr>ご自身の<wbr>仕事を<wbr>登録してください。<wbr>
       </p>
     </div>
   </section>
 
   <section id="basic">
     <div class="container">
-      <h2 style="margin-bottom:0.6em;">タスクを登録する</h2>
+      <h2 style="margin-bottom:0.6em;">タスクを<wbr>登録する</h2>
       <p style="color:var(--ink-soft); max-width:60ch;">
-        画面右上の <strong>「＋新規タスク」</strong> から登録します。
-        名前と期日だけ入れれば登録できます。あとから足せるので、最初から全部埋める必要はありません。
+        画面右上の <strong>「＋新規タスク」</strong> から<wbr>登録します。<wbr>
+        名前と<wbr>期日だけ<wbr>入れれば<wbr>登録できます。<wbr>あとから<wbr>足せるので、<wbr>最初から<wbr>全部<wbr>埋める<wbr>必要は<wbr>ありません。<wbr>
       </p>
 
       <div class="card" style="margin-top:24px;">
-        <h3>いちばん大事なのは「業務負荷」の選択です</h3>
+        <h3>いちばん<wbr>大事なのは<wbr>「業務負荷」の<wbr>選択です</h3>
         <p style="color:var(--ink-soft);">
-          はかどりは、タスクの「重さ」を次の4段階で集計します。ここを正しく選んでおくと、
-          あとから「何に時間を取られていたのか」が見えるようになります。
+          は<wbr>かどりは、<wbr>タスクの<wbr>「重さ」を<wbr>次の<wbr>4段階で<wbr>集計します。<wbr>ここを<wbr>正しく<wbr>選んで<wbr>おくと、<wbr>
+          あとから<wbr>「何に<wbr>時間を<wbr>取られていたのか」が<wbr>見えるようになります。<wbr>
         </p>
         <div class="table-wrap" style="margin-top:12px;">
           <table class="price-table">
@@ -151,17 +151,17 @@
           </table>
         </div>
         <p style="color:var(--ink-soft); margin-top:14px; margin-bottom:0;">
-          件数ではなく重さで並ぶので、「数は少ないのに全部『大』で手が空かない」といった状態が見えます。
-          HELP！は我慢せずに選んでください。それが見えることが、このツールを作った理由です。
+          件数ではなく<wbr>重さで<wbr>並ぶので、<wbr>「数は<wbr>少ないのに<wbr>全部<wbr>『大』で<wbr>手が<wbr>空かない」と<wbr>いった<wbr>状態が<wbr>見えます。<wbr>
+          HELP！は<wbr>我慢せずに<wbr>選んでください。<wbr>それが<wbr>見える<wbr>ことが、<wbr>この<wbr>ツールを<wbr>作った<wbr>理由です。<wbr>
         </p>
       </div>
 
       <div class="card" style="margin-top:24px;">
         <h3>色の意味</h3>
         <p style="color:var(--ink-soft); margin-bottom:0;">
-          一覧の行の左端に縦線が付きます。期日までの余裕を表していて、
-          <strong>線なしは余裕あり、薄い線は期日が近い、濃い線は今日か過ぎている</strong>、という見方です。
-          いちいち日付を読まなくても、左端を見るだけで急ぎのものが分かります。
+          一覧の<wbr>行の<wbr>左端に<wbr>縦線が<wbr>付きます。<wbr>期日までの<wbr>余裕を<wbr>表していて、<wbr>
+          <strong>線なしは<wbr>余裕あり、<wbr>薄い線は<wbr>期日が<wbr>近い、<wbr>濃い線は<wbr>今日か<wbr>過ぎている</strong>、と<wbr>いう<wbr>見方です。<wbr>
+          いちいち日付を<wbr>読まなくても、<wbr>左端を<wbr>見るだけで<wbr>急ぎの<wbr>ものが<wbr>分かります。<wbr>
         </p>
       </div>
     </div>
@@ -169,10 +169,10 @@
 
   <section class="alt" id="views">
     <div class="container">
-      <h2 style="margin-bottom:0.6em;">4つの見方を切り替える</h2>
+      <h2 style="margin-bottom:0.6em;">4つの<wbr>見方を<wbr>切り<wbr>替える</h2>
       <p style="color:var(--ink-soft); max-width:60ch;">
-        画面上部のタブで切り替えます。<strong>同じタスクを違う角度から見ているだけ</strong>なので、
-        どれかで編集すれば全部に反映されます。
+        画面上部の<wbr>タブで<wbr>切り<wbr>替えます。<strong>同じ<wbr>タスクを<wbr>違う<wbr>角度から<wbr>見ているだけ</strong>なので、<wbr>
+        どれかで<wbr>編集すれば<wbr>全部に<wbr>反映されます。<wbr>
       </p>
       <div class="table-wrap" style="margin-top:20px;">
         <table class="price-table">
@@ -186,8 +186,8 @@
         </table>
       </div>
       <p style="color:var(--ink-soft); margin-top:20px;">
-        左側のメニューにある <strong>「統計ダッシュボード」</strong> では、
-        全体の進み具合、メンバーごとの持ち件数、業務分類ごとの内訳をグラフで確認できます。
+        左側の<wbr>メニューに<wbr>ある<wbr> <strong>「統計ダッシュボード」</strong> では、<wbr>
+        全体の<wbr>進み具合、<wbr>メンバーごとの<wbr>持ち件数、<wbr>業務分類ごとの<wbr>内訳を<wbr>グラフで<wbr>確認できます。<wbr>
       </p>
     </div>
   </section>
@@ -196,48 +196,48 @@
     <div class="container">
       <h2 style="margin-bottom:0.6em;">チームで使う</h2>
       <p style="color:var(--ink-soft); max-width:60ch;">
-        <strong>フォルダごと共有フォルダに置くだけ</strong>です。サーバーの用意もアカウント登録も要りません。
+        <strong>フォルダごと<wbr>共有フォルダに<wbr>置くだけ</strong>です。<wbr>サーバーの<wbr>用意も<wbr>アカウント登録も<wbr>要りません。<wbr>
       </p>
       <ol class="steps" style="margin-top:24px;">
         <li>
-          <h3>共有フォルダに置く</h3>
-          <p>社内のファイルサーバーなど、メンバー全員がアクセスできる場所に <code>hakadori</code> フォルダを置きます。</p>
+          <h3>共有フォルダに<wbr>置く</h3>
+          <p>社内の<wbr>ファイルサーバーなど、<wbr>メンバー全員が<wbr>アクセスできる<wbr>場所に<wbr> <code>hakadori</code> フォルダを<wbr>置きます。</p>
         </li>
         <li>
-          <h3>各自が起動する</h3>
-          <p>使う人それぞれが「はかどり起動.bat」をダブルクリックし、
-            「新規ユーザー作成」で自分の名前を登録します。</p>
+          <h3>各自が<wbr>起動する</h3>
+          <p>使う<wbr>人それぞれが<wbr>「はかどり<wbr>起動.bat」を<wbr>ダブルクリックし、<wbr>
+            <wbr>「新規ユーザー作成」で<wbr>自分の<wbr>名前を<wbr>登録します。</p>
         </li>
         <li>
-          <h3>担当者を割り当てる</h3>
-          <p>タスクには主担当と副担当を設定できます。一覧の担当者フィルタで
-            「自分のタスクだけ」に絞り込めます。</p>
+          <h3>担当者を<wbr>割り<wbr>当てる</h3>
+          <p>タスクには<wbr>主担当と<wbr>副担当を<wbr>設定できます。<wbr>一覧の<wbr>担当者フィルタで<wbr>
+            <wbr>「自分の<wbr>タスクだけ」に<wbr>絞り込めます。</p>
         </li>
       </ol>
       <div class="note-box" style="margin-top:8px;">
-        <strong>同時に大人数で使うことは想定していません。</strong>
-        データを1つのファイルで持つ仕組みのため、数人程度までを目安にしてください。
-        また、<strong>ログイン認証の仕組みがありません。</strong>
-        共有フォルダにアクセスできる人は誰でも全タスクを見られます。
-        インターネットに公開することは絶対にしないでください。
+        <strong>同時に<wbr>大人数で<wbr>使う<wbr>ことは<wbr>想定していません。</strong>
+        データを<wbr>1つの<wbr>ファイルで<wbr>持つ<wbr>仕組みの<wbr>ため、<wbr>数人程度までを<wbr>目安にしてください。<wbr>
+        また、<strong>ログイン認証の<wbr>仕組みが<wbr>ありません。</strong>
+        共有フォルダに<wbr>アクセスできる<wbr>人は<wbr>誰でも<wbr>全タスクを<wbr>見られます。<wbr>
+        インターネットに<wbr>公開する<wbr>ことは<wbr>絶対にしないでください。<wbr>
       </div>
     </div>
   </section>
 
   <section class="alt" id="backup">
     <div class="container">
-      <h2 style="margin-bottom:0.6em;">バックアップと引っ越し</h2>
+      <h2 style="margin-bottom:0.6em;">バックアップと<wbr>引っ越し</h2>
       <p style="color:var(--ink-soft); max-width:60ch;">
-        データは <code>task_manager.db</code> というファイル1つに入っています。
-        <strong>このファイルをコピーするだけでバックアップになります。</strong>
-        別のパソコンに移すときも、このファイルを持っていけばそのまま続きから使えます。
+        データは <code>task_manager.db</code> と<wbr>いう<wbr>ファイル1つに<wbr>入っています。<wbr>
+        <strong>この<wbr>ファイルを<wbr>コピーするだけで<wbr>バックアップに<wbr>なります。</strong>
+        別の<wbr>パソコンに<wbr>移すときも、<wbr>この<wbr>ファイルを<wbr>持っていけば<wbr>そのまま<wbr>続きから<wbr>使えます。<wbr>
       </p>
       <div class="note-box" style="margin-top:20px;">
-        コピーするときは、<strong>はかどりを終了してから</strong>行ってください。
-        動いている最中にコピーすると、書きかけの状態が混ざることがあります。
+        コピーする<wbr>ときは、<strong>は<wbr>かどりを<wbr>終了してから</strong>行ってください。<wbr>
+       <wbr> 動いている<wbr>最中に<wbr>コピーすると、<wbr>書きかけの<wbr>状態が<wbr>混ざる<wbr>ことが<wbr>あります。<wbr>
       </div>
       <p style="color:var(--ink-soft); margin-top:20px;">
-        添付ファイルを使っている場合は、添付の保存フォルダもあわせてコピーしてください。
+        添付ファイルを<wbr>使っている<wbr>場合は、<wbr>添付の<wbr>保存フォルダも<wbr>あわせて<wbr>コピーしてください。<wbr>
       </p>
     </div>
   </section>
@@ -247,43 +247,43 @@
       <h2 style="margin-bottom:0.6em;">困ったとき</h2>
 
       <div class="card" style="margin-bottom:20px;">
-        <h3>「pip は認識されていません」と出る</h3>
+        <h3>「pip は<wbr>認識されていません」と<wbr>出る</h3>
         <p style="color:var(--ink-soft); margin-bottom:0;">
-          Python のインストール時に「Add Python to PATH」のチェックが入っていなかった可能性が高いです。
-          Python を入れ直し、最初の画面でチェックを入れてください。
+          Python の<wbr>インストール時に<wbr>「Add Python to PATH」の<wbr>チェックが<wbr>入っていなかった<wbr>可能性が<wbr>高いです。<wbr>
+          Python を<wbr>入れ直し、<wbr>最初の<wbr>画面で<wbr>チェックを<wbr>入れてください。<wbr>
         </p>
       </div>
 
       <div class="card" style="margin-bottom:20px;">
-        <h3>ブラウザが自動で開かない</h3>
+        <h3>ブラウザが<wbr>自動で<wbr>開かない</h3>
         <p style="color:var(--ink-soft); margin-bottom:0;">
-          黒い画面に表示されているアドレス（<code>http://127.0.0.1:</code> で始まるもの）を、
-          ブラウザのアドレス欄にコピーして開いてください。
+          黒い<wbr>画面に<wbr>表示されている<wbr>アドレス<wbr>（<code>http://127.0.0.1:</code> で<wbr>始まる<wbr>もの）を、<wbr>
+          ブラウザの<wbr>アドレス欄に<wbr>コピーして<wbr>開いてください。<wbr>
         </p>
       </div>
 
       <div class="card" style="margin-bottom:20px;">
-        <h3>画面がぎゅうぎゅうで見づらい</h3>
+        <h3>画面が<wbr>ぎゅうぎゅうで<wbr>見づらい</h3>
         <p style="color:var(--ink-soft); margin-bottom:0;">
-          はかどりは横幅を広く使う設計です。<strong>1400px以上のディスプレイ</strong>を推奨しています。
-          ノートパソコンで狭く感じる場合は、ブラウザの表示倍率を <strong>Ctrl と「－」</strong> で小さくすると収まります。
+          は<wbr>かどりは<wbr>横幅を<wbr>広く<wbr>使う<wbr>設計です。<strong>1400px以上の<wbr>ディスプレイ</strong>を<wbr>推奨しています。<wbr>
+          ノートパソコンで<wbr>狭く<wbr>感じる<wbr>場合は、<wbr>ブラウザの<wbr>表示倍率を<wbr> <strong>Ctrl と<wbr>「－」</strong> で<wbr>小さく<wbr>すると<wbr>収まります。<wbr>
         </p>
       </div>
 
       <div class="card" style="margin-bottom:20px;">
-        <h3>タスクが1件も表示されない</h3>
+        <h3>タスクが<wbr>1件も<wbr>表示されない</h3>
         <p style="color:var(--ink-soft); margin-bottom:0;">
-          画面上部の<strong>担当者フィルタが自分に設定されている</strong>可能性があります。
-          「担当者で絞り込み」に戻すと全件表示されます。
+          画面上部の<strong>担当者フィルタが<wbr>自分に<wbr>設定されている</strong>可能性が<wbr>あります。<wbr>
+          <wbr>「担当者で<wbr>絞り込み」に<wbr>戻すと<wbr>全件<wbr>表示されます。<wbr>
         </p>
       </div>
 
       <div class="card">
-        <h3>それでも解決しない</h3>
+        <h3>それでも<wbr>解決しない</h3>
         <p style="color:var(--ink-soft); margin-bottom:0;">
-          不具合の報告やご要望は<a href="contact.html">お問い合わせページ</a>からお送りください。
-          その際、お使いのWindowsのバージョンと、画面に出たメッセージがあればそのまま貼り付けていただけると助かります。
-          個人で開発・配布しているため、すべてにお応えできるとは限りませんが、必ず目を通します。
+          不具合の<wbr>報告や<wbr>ご要望は<a href="contact.html">お問い合わせページ</a>から<wbr>お送りください。<wbr>
+          <wbr>その<wbr>際、<wbr>お使いの<wbr>Windowsの<wbr>バージョンと、<wbr>画面に<wbr>出た<wbr>メッセージが<wbr>あれば<wbr>そのまま<wbr>貼り付けていただけると<wbr>助かります。<wbr>
+          個人で<wbr>開発・配布している<wbr>ため、<wbr>すべてに<wbr>お応えできるとは<wbr>限りませんが、<wbr>必ず目を<wbr>通します。<wbr>
         </p>
       </div>
     </div>
@@ -291,9 +291,9 @@
 
   <section class="alt">
     <div class="container" style="text-align:center;">
-      <h2 style="margin-bottom:0.3em;">まだダウンロードしていない方へ</h2>
-      <p style="color:var(--ink-soft); margin-bottom:28px;">機能制限はありません。無料でお使いいただけます。</p>
-      <a href="/downloads/hakadori-1.0.zip" class="btn btn-primary" download>はかどりをダウンロード</a>
+      <h2 style="margin-bottom:0.3em;">まだ<wbr>ダウンロードしていない<wbr>方へ</h2>
+      <p style="color:var(--ink-soft); margin-bottom:28px;">機能制限は<wbr>ありません。<wbr>無料で<wbr>お使いいただけます。</p>
+      <a href="/downloads/hakadori-1.0.zip" class="btn btn-primary" download>は<wbr>かどりを<wbr>ダウンロード</a>
     </div>
   </section>
 
@@ -305,6 +305,6 @@
   <small>© Gear Bloom</small>
 </footer>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="0 0 160 160"><path fill-rule="evenodd" d="M70.08,45.39 Q70.96,42.10 71.84,38.80 Q80.00,38.80 88.16,38.80 Q89.04,42.10 89.92,45.39 A36.00,36.00 0 0 1 94.64,47.11 Q98.17,43.62 103.74,41.18 Q110.72,45.58 115.88,52.02 Q113.53,56.89 109.85,59.87 A36.00,36.00 0 0 1 112.36,64.22 Q118.85,63.17 127.13,66.58 Q130.76,74.22 128.94,82.48 Q122.12,85.52 115.80,83.76 A36.00,36.00 0 0 1 114.93,88.71 Q122.13,92.63 126.88,103.63 Q125.77,112.35 117.92,116.30 Q108.71,113.66 105.01,105.90 A36.00,36.00 0 0 1 101.16,109.12 Q104.92,118.20 99.70,132.42 Q93.72,139.44 85.27,135.75 Q78.68,125.98 82.51,115.91 A36.00,36.00 0 0 1 77.49,115.91 Q74.14,126.83 57.66,135.15 Q48.27,137.84 45.49,128.47 Q46.96,114.47 58.84,109.12 A36.00,36.00 0 0 1 54.99,105.90 Q44.08,112.97 23.04,106.92 Q13.14,103.68 18.79,94.92 Q30.62,83.50 45.07,88.71 A36.00,36.00 0 0 1 44.20,83.76 Q29.75,81.91 16.53,60.17 Q9.77,51.27 20.83,49.65 Q39.68,48.36 47.64,64.22 A36.00,36.00 0 0 1 50.15,59.87 Q39.33,47.95 45.00,19.38 Q44.57,7.35 53.78,15.10 Q71.09,27.76 65.36,47.11 A36.00,36.00 0 0 1 70.08,45.39 Z M80.00,80.00 m-13.00,0 a13.00,13.00 0 1,0 26.00,0 a13.00,13.00 0 1,0 -26.00,0 Z"/></symbol></svg>
-<script src="v2/sub.js?v=141146" defer></script>
+<script src="v2/sub.js?v=141820" defer></script>
 </body>
 </html>
