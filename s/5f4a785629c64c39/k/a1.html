@@ -18,15 +18,20 @@
 #one{height:calc(900*var(--u))}#two{height:calc(970*var(--u));background:#fff}
 .man{position:absolute;left:calc(var(--x)*var(--u));top:calc(var(--t)*var(--u));width:calc(var(--w1)*var(--u))}
 @media(max-width:700px){:root{--u:calc(100cqw/390)}.pc{display:none}.sp{display:block}#one{height:calc(752*var(--u))}#two{height:calc(900*var(--u))}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes pon{from{opacity:0;transform:scale(1.35)}60%{opacity:1}to{opacity:1;transform:none}}
+@keyframes up{from{transform:translateY(103%)}to{transform:none}}@keyframes sl{from{transform:translateX(-100%)}to{transform:none}}@keyframes fd{from{opacity:0}}
+#one h1 .t,#one>span .t{animation:pon .26s cubic-bezier(.2,.9,.3,1) both;animation-delay:calc(var(--i)*.07s)}
+#one img.man{animation:up .75s cubic-bezier(.16,.9,.25,1) .62s both}#one .bx{animation:sl .5s cubic-bezier(.6,0,.1,1) .5s both}#one .yl,#one p.v{animation:fd .4s 1.15s both}}
 #pg{container-type:inline-size}</style></head><body><div id="pg">
 <header class="sheet" id="one">
 <h1 aria-label="長崎のお店を、そのままホームページに。">
 <span aria-hidden="true" class="pc">
-<span class="t" style="--x:6;--t:62;--s:344">長</span><span class="t" style="--x:334;--t:62;--s:344">崎</span>
-<span class="t" style="--x:668;--t:222;--s:172">の</span><span class="t" style="--x:810;--t:222;--s:172">お</span>
-<span class="t" style="--x:966;--t:28;--s:352">店</span><span class="t" style="--x:1300;--t:236;--s:134">を</span>
-<span class="t" style="--x:4;--t:398;--s:232">そ</span><span class="t" style="--x:212;--t:404;--s:226">の</span><span class="t" style="--x:432;--t:396;--s:234">ま</span><span class="t" style="--x:640;--t:396;--s:234">ま</span>
-<span class="t" style="--x:8;--t:626;--s:126;letter-spacing:-.1em">ホームページに。</span>
+<span class="t" style="--i:0;--x:6;--t:62;--s:344">長</span><span class="t" style="--i:1;--x:334;--t:62;--s:344">崎</span>
+<span class="t" style="--i:2;--x:668;--t:222;--s:172">の</span><span class="t" style="--i:3;--x:810;--t:222;--s:172">お</span>
+<span class="t" style="--i:4;--x:966;--t:28;--s:352">店</span><span class="t" style="--i:5;--x:1300;--t:236;--s:134">を</span>
+<span class="t" style="--i:6;--x:4;--t:398;--s:232">そ</span><span class="t" style="--i:7;--x:212;--t:404;--s:226">の</span><span class="t" style="--i:8;--x:432;--t:396;--s:234">ま</span><span class="t" style="--i:0;--x:640;--t:396;--s:234">ま</span>
+<span class="t" style="--i:1;--x:8;--t:626;--s:126;letter-spacing:-.1em">ホームページに。</span>
 </span></h1>
 <div class="bx pc" style="--x:0;--t:770;--w1:1440;--h:130"></div>
 <img class="man pc" src="i/man.webp" alt="Gear Bloomをひとりでやっている野﨑大雅。両手で顔のまわりに枠をつくっている" style="--x:884;--t:314;--w1:452">
@@ -36,12 +41,12 @@
 <p class="t yl pc" style="--x:20;--t:796;--s:46;letter-spacing:-.05em">お支払いは、できあがりを見てから。</p>
 <p class="p yl pc" style="--x:22;--t:856;--s:17;--w1:860;--l:1.3">ひな形には当てはめません。お店にあるものからつくって、数ページなら2万円から。</p>
 <p class="t v pc" style="--x:856;--t:420;--s:23;letter-spacing:.06em">この人が、ぜんぶつくります。</p>
-<a class="t v yl pc" style="--x:1376;--t:388;--s:30;background:var(--b);padding:calc(18*var(--u)) calc(17*var(--u)) calc(22*var(--u));height:calc(512*var(--u));letter-spacing:.04em" href="https://line.me/R/ti/p/@qyw6142f"><i>LINE</i>で相談する（見積もりまで無料）</a>
+<a class="t v yl pc" style="--x:1376;--t:388;--s:26;background:var(--b);padding:calc(18*var(--u)) calc(19*var(--u)) calc(16*var(--u));height:calc(512*var(--u));letter-spacing:.04em" href="https://line.me/R/ti/p/@qyw6142f"><i>LINE</i>で相談する（見積もりまで無料）</a>
 
 <span aria-hidden="true" class="sp">
-<span class="t" style="--x:0;--t:42;--s:200">長</span><span class="t" style="--x:190;--t:42;--s:200">崎</span>
-<span class="t" style="--x:4;--t:238;--s:84">の</span><span class="t" style="--x:78;--t:238;--s:84">お</span><span class="t" style="--x:158;--t:222;--s:190">店</span><span class="t" style="--x:338;--t:322;--s:58">を</span>
-<span class="t v" style="--x:8;--t:334;--s:76;letter-spacing:-.06em">そのまま</span></span>
+<span class="t" style="--i:2;--x:0;--t:42;--s:200">長</span><span class="t" style="--i:3;--x:190;--t:42;--s:200">崎</span>
+<span class="t" style="--i:4;--x:4;--t:238;--s:84">の</span><span class="t" style="--i:5;--x:78;--t:238;--s:84">お</span><span class="t" style="--i:6;--x:158;--t:222;--s:190">店</span><span class="t" style="--i:7;--x:338;--t:322;--s:58">を</span>
+<span class="t v" style="--i:8;--x:8;--t:334;--s:76;letter-spacing:-.06em">そのまま</span></span>
 <img class="man sp" src="i/man.webp" alt="" style="--x:92;--t:392;--w1:272">
 <div class="bx sp" style="--x:0;--t:628;--w1:390;--h:124"></div>
 <span aria-hidden="true" class="t yl sp" style="--x:6;--t:636;--s:54;letter-spacing:-.13em">ホームページに。</span>
