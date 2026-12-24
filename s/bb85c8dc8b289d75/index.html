@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="referrer" content="no-referrer">
+<title>写真にしかわ｜島原市有明町大三東の写真館（ご提案用の見本）</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gear Bloom">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="写真にしかわ｜島原市有明町大三東の写真館（ご提案用の見本）">
+<meta property="og:description" content="Gear Bloomがご提案用に作成したホームページのたたき台です。">
+<meta property="og:url" content="https://gearbloom.jp/s/bb85c8dc8b289d75/">
+<meta property="og:image" content="https://gearbloom.jp/s/bb85c8dc8b289d75/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>document.documentElement.className+=' js'</script>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* 写真にしかわ ご提案用たたき台（Gear Bloom）
+   色は有明海の夜明けから：空の白、水平線の桃色、海の紺。差し色は七五三の着物の朱。
+   冒頭：画面いっぱいの海が、スクロールで白い縁の一枚の写真になり、そこに家族が立つ。
+   目玉：柱の背くらべ。印の高さはおおよその背丈で、節目ごとの撮りどきが分かる。
+   動きはすべて飾り。JSが無くても全部読める（html.js のときだけ重ねる） */
+:root{--ink:#17324a;--sea:#1f4a6b;--sub:#56697a;--sky:#f1f3f7;--dawn:#edc9d2;--shu:#c23b2c;--line:#cfd8e0;--p:0;--q:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--sky);color:var(--ink);font-family:"Zen Kaku Gothic New",sans-serif;font-size:16px;line-height:2;overflow-x:clip}
+main{overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+h1,h2,h3,.m{font-family:"Shippori Mincho B1",serif;font-weight:500}
+.tate{writing-mode:vertical-rl;white-space:nowrap}
+.mihon{background:var(--ink);color:#fff;font-size:12px;line-height:1.6;letter-spacing:.04em;text-align:center;padding:8px 16px}
+
+/* ---- 冒頭 ---- */
+.hero{position:relative}
+.pin{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:var(--sky)}
+html.js .hero{height:260vh;height:260svh}
+html.js .pin{position:sticky;top:0}
+.print{position:absolute;overflow:hidden;background:#fff;
+  left:calc(var(--p)*30%);right:calc(var(--p)*7%);top:calc(var(--p)*13%);bottom:calc(var(--p)*15%);
+  padding:calc(var(--p)*16px) calc(var(--p)*16px) calc(var(--p)*58px);
+  transform:rotate(calc(var(--p)*1.2deg));box-shadow:0 calc(var(--p)*22px) calc(var(--p)*50px) rgba(23,50,74,.2)}
+.print .in{position:relative;width:100%;height:100%;overflow:hidden}
+.print img{position:absolute;left:0;top:0}
+.print .s1{object-position:50% 55%}
+.print .s2{opacity:var(--q);object-position:50% 58%}
+.print .cap{position:absolute;left:20px;bottom:14px;font-size:14px;letter-spacing:.12em;line-height:1.8;opacity:var(--q)}
+.name{position:absolute;left:5vw;top:26px;z-index:3;line-height:1.5}
+.name b{display:block;font-family:"Shippori Mincho B1",serif;font-weight:700;font-size:21px;letter-spacing:.14em}
+.name span{font-size:12px;letter-spacing:.14em}
+.t1{position:absolute;right:9vw;top:13vh;z-index:2;font-size:min(8.8vh,7vw);line-height:1.55;letter-spacing:.1em;opacity:calc(1 - var(--p)*2.4)}
+.t2{position:absolute;left:5vw;top:30%;width:22vw;z-index:2;opacity:calc(var(--q)*1.4 - .3)}
+.t2 h2{font-size:clamp(24px,2.5vw,38px);line-height:1.75;letter-spacing:.06em}
+.t2 p{margin-top:20px;font-size:15px;color:var(--sub)}
+.go{position:absolute;left:5vw;bottom:44px;z-index:3;background:var(--shu);color:#fff;text-decoration:none;font-weight:500;letter-spacing:.1em;padding:12px 26px;line-height:1.6}
+
+.wrap{max-width:1160px;margin:0 auto;padding-left:5vw;padding-right:5vw}
+.h{font-size:clamp(28px,3.7vw,50px);line-height:1.6;letter-spacing:.07em}
+.nb{display:inline-block}
+.lead{margin-top:18px;color:var(--sub);max-width:34em}
+.tbd{font-size:12.5px;line-height:1.9;color:var(--sub)}
+
+/* ---- 背くらべ ---- */
+.kurabe{padding:120px 0 0}
+.kg{list-style:none;margin:44px auto 0;max-width:1160px;padding:0 5vw}
+.kg li{display:grid;grid-template-columns:240px 1fr;gap:36px;align-items:center;padding:26px 0;border-top:1px solid var(--line)}
+.kg .ph{height:200px;overflow:hidden}
+.kg .age{display:block;font-size:14px;letter-spacing:.1em;color:var(--shu);font-weight:700;line-height:1.7}
+.kg h3{font-size:clamp(26px,2.6vw,37px);line-height:1.5;letter-spacing:.08em;margin:6px 0 10px}
+.post{display:none}
+html.js .stage{height:560vh;height:560svh;margin-top:10px}
+html.js .stick{position:sticky;top:0;height:100vh;height:100svh;min-height:540px;overflow:hidden}
+html.js .kg{margin:0;padding:0;max-width:none;position:static}
+html.js .kg li{display:block;padding:0;border:0;opacity:0;visibility:hidden;transition:opacity .7s,visibility .7s}
+html.js .kg li.on{opacity:1;visibility:visible}
+html.js .kg .ph{position:absolute;right:5vw;top:11%;width:43vw;height:78%}
+html.js .kg .tx{position:absolute;left:5vw;top:34%;width:27vw}
+html.js .post{display:block;position:absolute;left:36vw;width:9vw;max-width:124px;min-width:52px;top:0;bottom:0;
+  background:linear-gradient(90deg,#d9c19b 0,#ecd9ba 14%,#f1e2c8 46%,#e9d5b4 82%,#cdb38a 100%)}
+.post i{position:absolute;left:0;width:46%;border-top:2px solid #7a6543;font-style:normal;font-size:12px;line-height:1.3;color:#5f4d31;padding:3px 0 0 8px;white-space:nowrap;transform:translateY(100%)}
+.post .mk{position:absolute;left:0;right:-60px;height:3px;background:var(--shu);bottom:var(--h,4%);transition:bottom .9s cubic-bezier(.3,.8,.2,1)}
+
+/* ---- 七五三 ---- */
+.mairi{position:relative;margin-top:130px;background:var(--ink);color:#fff}
+.mairi .g{display:grid;grid-template-columns:1fr 46vw;min-height:104vh}
+.mairi .ph{overflow:hidden}
+.mairi .ph img{object-position:50% 78%}
+.mairi .tx{padding:110px 5vw 90px;display:flex;flex-direction:column;justify-content:space-between}
+.mairi .tate{font-size:min(8vh,5.4vw);line-height:1.55;letter-spacing:.1em;align-self:flex-end;font-weight:500}
+.mairi p{max-width:27em;color:#dbe4ec}
+.mairi .tbd{color:#a9bac8;margin-top:14px}
+
+/* ---- ふたりの写真 ---- */
+.futari{padding:140px 0 0}
+.futari .g{display:grid;grid-template-columns:5fr 6fr;gap:6vw;align-items:end}
+.futari .a{height:74vh;min-height:480px;margin-left:-5vw}
+.futari .b{height:46vh;min-height:320px;margin-top:46px}
+.futari .b img{object-position:50% 74%}
+
+/* ---- そのほかの撮影 ---- */
+.hoka{padding:130px 0 0}
+.hoka dl{margin-top:34px;border-top:1px solid var(--ink)}
+.hoka .r{display:grid;grid-template-columns:240px 1fr;gap:30px;padding:24px 0;border-bottom:1px solid var(--line)}
+.hoka dt{font-family:"Shippori Mincho B1",serif;font-size:23px;letter-spacing:.08em;line-height:1.6}
+.hoka dd{color:var(--sub)}
+
+/* ---- ご相談 ---- */
+.soudan{margin-top:140px;background:var(--dawn)}
+.soudan .h{font-size:clamp(25px,2.7vw,37px)}
+.soudan .g{display:grid;grid-template-columns:1fr 1fr;gap:7vw;padding-top:110px;padding-bottom:110px}
+.kiku{list-style:none;counter-reset:k;margin-top:30px}
+.kiku li{counter-increment:k;display:flex;gap:20px;align-items:baseline;font-size:18px;padding:14px 0;border-top:1px solid rgba(23,50,74,.25)}
+.kiku li::before{content:counter(k);font-family:"Shippori Mincho B1",serif;font-size:27px;color:var(--shu);line-height:1}
+.btn{display:inline-block;margin-top:30px;background:var(--ink);color:#fff;text-decoration:none;font-weight:500;letter-spacing:.08em;padding:14px 30px;line-height:1.6}
+.info .r{display:grid;grid-template-columns:6.5em 1fr;gap:12px;padding:15px 0;border-bottom:1px solid rgba(23,50,74,.22)}
+.info dt{font-weight:700}
+.map{margin-top:26px;border:1px dashed rgba(23,50,74,.5);height:190px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:14px;line-height:1.9}
+footer{background:var(--ink);color:#fff;padding:44px 5vw 54px;text-align:center;line-height:1.9}
+footer b{font-family:"Shippori Mincho B1",serif;font-weight:500;font-size:22px;letter-spacing:.16em}
+footer p{font-size:13px;color:#c5d2dd}
+.rv{opacity:1}
+html.js .rv{opacity:0;transform:translateY(22px);transition:opacity 1s,transform 1s}
+html.js .rv.in{opacity:1;transform:none}
+a:focus-visible{outline:3px solid var(--shu);outline-offset:4px}
+
+@media (max-width:760px){
+  body{font-size:15.5px}
+  .print{left:calc(var(--p)*7%);right:calc(var(--p)*7%);top:calc(var(--p)*12%);bottom:calc(var(--p)*39%);padding:calc(var(--p)*10px) calc(var(--p)*10px) calc(var(--p)*44px)}
+  .print .cap{left:14px;bottom:9px;font-size:12.5px;letter-spacing:.04em}
+  .name{top:20px}.name b{font-size:19px}
+  .t1{right:7vw;top:15vh;font-size:min(7.6vh,13vw)}
+  .t2{left:7vw;right:7vw;width:auto;top:65%}
+  .t2 h2{font-size:23px;line-height:1.65}.t2 p{margin-top:8px;font-size:14px;line-height:1.85}
+  .go{left:7vw;bottom:26px;padding:10px 22px}
+  .kurabe{padding-top:84px}
+  .kg li{grid-template-columns:1fr;gap:14px}
+  html.js .kg .ph{right:0;left:78px;width:auto;top:0;height:54%}
+  html.js .kg .tx{left:98px;right:6vw;width:auto;top:58%}
+  html.js .kg .tx p{font-size:14.5px;line-height:1.85}
+  html.js .post{left:0;width:58px;max-width:none}
+  .post .mk{right:-20px}
+  .post i{font-size:10.5px;padding-left:4px;width:62%}
+  .mairi{margin-top:90px}
+  .mairi .g{grid-template-columns:1fr;min-height:0}
+  .mairi .ph{height:112vw}
+  .mairi .tx{padding:56px 7vw 70px;display:block}
+  .mairi .tate{font-size:10.4vw;margin:0 0 44px auto}
+  .futari{padding-top:96px}
+  .futari .g{grid-template-columns:1fr;gap:44px}
+  .futari .a{height:118vw;min-height:0;margin-right:9vw}
+  .futari .b{height:80vw;min-height:0;margin-left:9vw;margin-right:-5vw}
+  .hoka{padding-top:96px}
+  .hoka .r{grid-template-columns:1fr;gap:4px;padding:20px 0}
+  .soudan{margin-top:100px}
+  .soudan .g{grid-template-columns:1fr;gap:56px;padding-top:76px;padding-bottom:80px}
+  .btn{display:block;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}html.js .rv{opacity:1;transform:none;transition:none}.post .mk,html.js .kg li{transition:none}}
+</style>
+</head>
+<body>
+<p class="mihon">Gear Bloom がご提案用にお作りした見本です。写真にしかわ様の公式サイトではありません。写真はすべて仮のものです。</p>
+<main>
+<section class="hero" id="top">
+  <div class="pin">
+    <div class="name"><b>写真にしかわ</b><span>島原市有明町大三東の写真館</span></div>
+    <h1 class="t1 tate">海のそばで、<br>今日を残す。</h1>
+    <div class="print">
+      <div class="in">
+        <img class="s1" src="https://images.unsplash.com/photo-1707489636403-c539c2cdc101?w=2000&q=75&auto=format&fit=crop" alt="（仮の写真）夜明けの海">
+        <img class="s2" src="https://images.unsplash.com/flagged/photo-1568264634208-142328cb107d?w=1600&q=75&auto=format&fit=crop" alt="（仮の写真）海辺で手をつなぐ家族">
+      </div>
+      <p class="cap m">いつもの海も、家族と立てば、一枚の写真に。</p>
+    </div>
+    <div class="t2">
+      <h2>見慣れた景色が、<br>わが家の一枚に<br>なります。</h2>
+      <p>スタジオでも、外でも。ロケ撮影も承ります。</p>
+    </div>
+    <a class="go" href="#soudan">撮影の相談をする</a>
+  </div>
+</section>
+
+<section class="kurabe" id="itsu">
+  <div class="wrap">
+    <h2 class="h"><span class="nb">次の写真は、</span><span class="nb">いつ撮りますか。</span></h2>
+    <p class="lead">柱の背くらべのように、大きくなるたびに一枚ずつ。節目ごとの、撮りどきの目安です。</p>
+  </div>
+  <div class="stage">
+    <div class="stick">
+      <div class="post" aria-hidden="true">
+        <i style="bottom:27%">1か月</i><i style="bottom:47%">3歳</i><i style="bottom:55%">5歳</i><i style="bottom:60.5%">7歳</i><i style="bottom:82%">大人</i>
+        <span class="mk"></span>
+      </div>
+      <ol class="kg">
+        <li data-h="6%"><div class="ph"><img src="https://images.unsplash.com/photo-1585010873004-923f9a54e54e?w=1400&q=75&auto=format&fit=crop" alt="（仮の写真）おなかに手をあてる妊婦さん" loading="lazy"></div>
+          <div class="tx"><span class="age">生まれる前に</span><h3>マタニティ</h3><p>妊娠8か月ごろが目安です。体調のよい日を選んで、無理のない時間で。</p></div></li>
+        <li data-h="27%"><div class="ph"><img src="https://images.unsplash.com/photo-1582486225644-aeacf6aa0b1b?w=1400&q=75&auto=format&fit=crop" alt="（仮の写真）赤ちゃんの手を包む大人の手" loading="lazy"></div>
+          <div class="tx"><span class="age">生後1か月ごろ</span><h3>お宮参り</h3><p>おじいちゃん、おばあちゃんも一緒に。暑さ寒さの厳しい時期は、少しずらしても大丈夫です。</p></div></li>
+        <li data-h="55%"><div class="ph"><img src="https://images.unsplash.com/photo-1766524871966-f4719ac12c73?w=1200&h=1500&q=75&auto=format&fit=crop&crop=focalpoint&fp-x=.55&fp-y=.79&fp-z=2" alt="（仮の写真）着物姿の女の子の後ろ姿" loading="lazy"></div>
+          <div class="tx"><span class="age">3歳・5歳・7歳の秋</span><h3>七五三</h3><p>お参りは11月15日の前後に。写真だけ先に済ませておく方法もあります。</p></div></li>
+        <li data-h="60.5%"><div class="ph"><img src="https://images.unsplash.com/photo-1783169204582-5b86f90c4715?w=1400&q=75&auto=format&fit=crop" alt="（仮の写真）ランドセルを背負った後ろ姿" loading="lazy" style="object-position:84% 50%"></div>
+          <div class="tx"><span class="age">6歳の春から</span><h3>入学・卒業</h3><p>ランドセルが大きく見えるのは、最初の春だけ。制服が届いたら、入学式の前にも撮れます。</p></div></li>
+        <li data-h="82%"><div class="ph"><img src="https://images.unsplash.com/photo-1782790379385-974d62736a5d?w=1400&q=75&auto=format&fit=crop" alt="（仮の写真）手をつないで歩く和装のふたり" loading="lazy" style="object-position:50% 80%"></div>
+          <div class="tx"><span class="age">大人になって</span><h3>フォトウェディング</h3><p>スタジオでも、思い出の場所でも。季節の希望があれば、早めにご相談ください。</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="mairi" id="shichigosan">
+  <div class="g">
+    <div class="tx">
+      <h2 class="tate">衣装のまま、<br>お参りへ。</h2>
+      <div class="rv">
+        <p>七五三は、撮影で着た衣装のままお参りに行けます。支度が一度で済むので、小さなお子さまの負担も軽くなります。</p>
+        <p class="tbd">紹介記事をもとにした仮の文です。衣装の点数、時間、料金とあわせて、お店に伺って直します。</p>
+      </div>
+    </div>
+    <div class="ph"><img src="https://images.unsplash.com/photo-1766524871966-f4719ac12c73?w=1600&q=75&auto=format&fit=crop" alt="（仮の写真）着物で神社へ向かう女の子の後ろ姿" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="futari" id="wedding">
+  <div class="wrap g">
+    <div class="a rv"><img src="https://images.unsplash.com/photo-1782790379118-77759857e085?w=1400&q=75&auto=format&fit=crop" alt="（仮の写真）和装のふたりの後ろ姿" loading="lazy"></div>
+    <div>
+      <h2 class="h">ふたりの場所で、<br>撮れます。</h2>
+      <p class="lead">婚礼の写真は、スタジオのほか、外でのロケ撮影も承ります。はじめて会った場所、よく行く海。撮りたい場所があれば教えてください。</p>
+      <div class="b rv"><img src="https://images.unsplash.com/photo-1765375751798-3c401528cda3?w=1400&q=75&auto=format&fit=crop" alt="（仮の写真）水辺で和傘をさす和装のふたり" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="hoka" id="hoka">
+  <div class="wrap">
+    <h2 class="h">毎日の用事の写真も。</h2>
+    <dl>
+      <div class="r"><dt>証明写真</dt><dd>履歴書、受験、マイナンバーカード、パスポート、免許証など。</dd></div>
+      <div class="r"><dt>家族写真</dt><dd>記念日でなくても。毎年同じ時期に撮る方にも。</dd></div>
+      <div class="r"><dt>商品の撮影</dt><dd>お店や通販で使う、商品の写真。</dd></div>
+      <div class="r"><dt>建物の撮影</dt><dd>店舗や住宅、施設の外観と内装。</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="soudan" id="soudan">
+  <div class="wrap g">
+    <div>
+      <h2 class="h">決まっていなくても、<br>ご相談ください。</h2>
+      <p class="lead" style="color:var(--ink)">この3つを書いて送ると、話が早く進みます。</p>
+      <ol class="kiku"><li>何の記念の写真か</li><li>撮りたい時期</li><li>写る人数と、お子さまの年齢</li></ol>
+      <a class="btn" href="https://www.instagram.com/nishikawa_photostudio/" rel="noopener">InstagramのDMで相談する</a>
+    </div>
+    <div class="info">
+      <dl>
+        <div class="r"><dt>ご予約</dt><dd>InstagramのDM、公式LINE、お電話で</dd></div>
+        <div class="r"><dt>電話</dt><dd>0957-68-0863</dd></div>
+        <div class="r"><dt>場所</dt><dd>長崎県島原市有明町大三東丙<br>島原鉄道 大三東駅の近く</dd></div>
+        <div class="r"><dt>営業時間</dt><dd>時間と定休日は、お店に伺って載せます</dd></div>
+        <div class="r"><dt>料金</dt><dd>撮影ごとの目安を、お店に伺って載せます</dd></div>
+      </dl>
+      <div class="map">（ここにGoogleマップが入ります）</div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><b>写真にしかわ</b><p>長崎県島原市有明町大三東</p><p>この見本の制作：Gear Bloom</p></footer>
+<script>
+(function(){
+  var d=document,root=d.documentElement,hero=d.querySelector('.hero'),pin=d.querySelector('.pin'),stage=d.querySelector('.stage'),
+      li=[].slice.call(d.querySelectorAll('.kg li')),mk=d.querySelector('.mk'),cur=-1,tick=false;
+  function cl(v){return v<0?0:v>1?1:v}
+  function run(){
+    tick=false;
+    var H=window.innerHeight,r=hero.getBoundingClientRect(),t=cl(-r.top/(r.height-pin.offsetHeight));
+    var p=cl(t/.5),q=cl((t-.45)/.35);p=p*p*(3-2*p);
+    pin.style.setProperty('--p',p.toFixed(4));pin.style.setProperty('--q',q.toFixed(4));
+    var s=stage.getBoundingClientRect(),k=cl(-s.top/(s.height-H)),n=Math.min(li.length-1,Math.floor(k*li.length));
+    if(n!==cur){cur=n;li.forEach(function(e,i){e.classList.toggle('on',i===n)});mk.style.setProperty('--h',li[n].getAttribute('data-h'))}
+  }
+  function req(){if(!tick){tick=true;requestAnimationFrame(run)}}
+  try{
+    addEventListener('scroll',req,{passive:true});addEventListener('resize',req);run();
+    var rv=[].slice.call(d.querySelectorAll('.rv'));
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px'});
+    rv.forEach(function(e){io.observe(e)});
+  }catch(e){root.className=root.className.replace(/\bjs\b/,'')}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a026c385189d4b33abcb084dcc957a0c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
