@@ -26,7 +26,7 @@ h1,h2,.k{font-family:KT,"Hiragino Mincho ProN",serif;font-weight:800}
 .v small{font:700 14px/1.2 LS,sans-serif;letter-spacing:.04em;margin-top:8px;display:inline-block}
 .dish{grid-column:1/3;display:flex;align-items:baseline;justify-content:space-between;gap:10px;height:min(calc(var(--vw)*21.5),92px);overflow:hidden;position:relative}
 .dish .k{font-size:var(--fs);line-height:1.18;white-space:nowrap;letter-spacing:-.03em}
-.yen{font-weight:700;font-size:17px;white-space:nowrap}.yen i{font-size:34px;letter-spacing:-.03em}
+.yen{font-family:KT,serif;font-weight:800;font-size:17px;white-space:nowrap}.yen i{font-size:34px;letter-spacing:-.03em}
 .ph{position:relative;overflow:hidden;background:var(--k)}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .36s,transform .9s cubic-bezier(.2,0,.1,1)}.ph img.on{opacity:1;transform:none}
 .tabs{display:grid;grid-template-columns:repeat(6,1fr);background:var(--k);gap:0;height:70px}
 .tabs button{position:relative;background:var(--c);color:var(--k);font:800 30px/1 KT,serif;transition:transform .2s,filter .2s}
@@ -36,14 +36,14 @@ h1,h2,.k{font-family:KT,"Hiragino Mincho ProN",serif;font-weight:800}
 .in{animation:up .44s cubic-bezier(.2,.8,.2,1)}.out{animation:gone .3s cubic-bezier(.5,0,.8,.4) forwards}
 @keyframes up{from{transform:translateY(104%)}}@keyframes gone{to{transform:translateY(-104%)}}
 /* 中身 */
-section{padding:84px var(--m) 0}h2{font-size:min(calc(var(--vw)*9.4),42px);line-height:1.32;letter-spacing:-.02em}
+section{padding:84px var(--m) 0}h2{font-size:min(calc(var(--vw)*8.7),42px);line-height:1.32;letter-spacing:-.02em}
 .p{margin-top:16px}
 .week{margin:28px calc(var(--m)*-1) 0}.week li{display:grid;grid-template-columns:74px minmax(0,1fr) 38%;align-items:center;height:92px;border-top:4px solid #fff}
 .week b{align-self:stretch;display:grid;place-items:center;background:var(--c);font:800 44px/1 KT,serif}.week span{padding:0 0 0 16px;font-weight:700;font-size:20px;line-height:1.35}.week img{width:100%;height:88px;object-fit:cover}
 .fact{margin-top:24px;border-bottom:2px solid var(--k)}.fact div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-top:2px solid var(--k);padding:13px 0;line-height:1.5}.fact dt{font-weight:700}.fact dd{text-align:right}
 .cham{padding:0;margin-top:88px;position:relative;background:#d92b1c;color:#fff}.cham img{width:100%;height:calc(var(--vw)*96);object-fit:cover}.cham div{padding:26px var(--m) 34px}.cham .yen{margin-top:8px}.cham p+p{margin-top:8px}
 .menu{margin-top:22px}.menu h3{font-size:15px;font-weight:700;margin-top:30px;padding-bottom:6px;border-bottom:2px solid var(--k)}
-.menu li{display:flex;justify-content:space-between;align-items:baseline;padding:9px 0 0;font-family:KT,serif;font-weight:800;font-size:25px;line-height:1.5}.menu li i{font:700 21px/1 LS,sans-serif}.menu li small{font:400 14px/1.4 LS,sans-serif;margin-left:10px}
+.menu li{display:flex;align-items:baseline;padding:9px 0 0;font-family:KT,serif;font-weight:800;font-size:25px;line-height:1.5}.menu li i{font:700 21px/1 LS,sans-serif;margin-left:auto}.menu li small{font:400 14px/1.4 LS,sans-serif;margin-left:10px}
 .seat{margin-top:26px;background:#f1efe9;margin-inline:calc(var(--m)*-1);padding:24px var(--m) 26px}.seat svg{display:block;width:100%;max-width:440px;height:auto;margin:0 auto}
 .seat circle{fill:#fff;stroke:var(--k);stroke-width:2.4;transition:fill .25s}.seat circle.on{fill:#e4572e}
 .t{display:flex;align-items:baseline;gap:14px;margin-top:18px}.t b{font-size:38px;line-height:1.1;letter-spacing:-.02em;min-width:3.1em}.t span{font-weight:700;line-height:1.5}
@@ -82,7 +82,7 @@ footer{margin-top:88px;padding:30px var(--m) 36px;background:#f1efe9;font-size:1
 <section id="week"><h2>日<wbr>替わりは、<br>曜日で<wbr>決まっています</h2><p class="p">から<wbr>揚げが<wbr>食べたい<wbr>人は<wbr>水曜に、<wbr>かつ丼なら<wbr>金曜に<wbr>どうぞ。<wbr>来る<wbr>前に、<wbr>お昼を<wbr>決められます。</p>
 <ul class="week" id="wk"><li style="--c:#ffc916"><b>月</b><span>とり天定食</span><img src="https://images.unsplash.com/photo-1794380725220-f103fd6830a6?w=500&h=300&fit=crop&crop=focalpoint&fp-x=0.45&fp-y=0.5&fp-z=1.25&q=72&auto=format" alt="" loading="lazy" width="500" height="300"></li><li style="--c:#f2643d"><b>火</b><span>肉野菜炒め定食</span><img src="https://images.unsplash.com/photo-1794825908413-d1bdbd20f564?w=500&h=300&fit=crop&crop=focalpoint&fp-x=0.47&fp-y=0.55&fp-z=1.25&q=72&auto=format" alt="" loading="lazy" width="500" height="300"></li><li style="--c:#6fc2ee"><b>水</b><span>から揚げ定食</span><img src="https://images.unsplash.com/photo-1679640616372-424bc1ede223?w=500&h=300&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.62&fp-z=1.25&q=72&auto=format" alt="" loading="lazy" width="500" height="300"></li><li style="--c:#8fce5a"><b>木</b><span>あじフライ定食</span><img src="https://images.unsplash.com/photo-1693129361452-f9a777fe625e?w=500&h=300&fit=crop&crop=focalpoint&fp-x=0.6&fp-y=0.5&fp-z=1.25&q=72&auto=format" alt="" loading="lazy" width="500" height="300"></li><li style="--c:#ff9a1f"><b>金</b><span>かつ丼</span><img src="https://images.unsplash.com/photo-1762398948309-efc21c1f3764?w=500&h=300&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.55&fp-z=1.25&q=72&auto=format" alt="" loading="lazy" width="500" height="300"></li><li style="--c:#f59bb0"><b>土</b><span>海鮮丼</span><img src="https://images.unsplash.com/photo-1707555427106-d443fdcc1e6e?w=500&h=300&fit=crop&crop=focalpoint&fp-x=0.45&fp-y=0.55&fp-z=1.25&q=72&auto=format" alt="" loading="lazy" width="500" height="300"></li></ul>
 <dl class="fact"><div><dt>どの日も</dt><dd>700円</dd></div><div><dt>付いてくる<wbr>もの</dt><dd>ごはん、<wbr>みそ汁、<wbr>漬物<br>（丼の<wbr>日は、<wbr>みそ汁と<wbr>漬物）</dd></div><div><dt>ごはんの<wbr>大盛り</dt><dd>0円</dd></div><div><dt>数</dt><dd>昼も<wbr>夜も、<wbr>なくなるまで</dd></div></dl></section>
-<section class="cham"><img src="https://images.unsplash.com/photo-1785735555413-dbeb0669e213?w=1200&h=1150&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.62&fp-z=1.55&q=72&auto=format" alt="キャベツ、もやし、いか、かまぼこがのったちゃんぽん" loading="lazy" width="1000" height="960"><div><h2>ちゃん<wbr>ぽんは、<br>毎日<wbr>あります</h2><p class="yen"><i>850</i>円</p><p>キャベツ、<wbr>もやし、<wbr>いか、<wbr>かまぼこ。<wbr>白い<wbr>スープで<wbr>煮てあります。<wbr>麺の<wbr>大盛りは<wbr>100円です。</p></div></section>
+<section class="cham"><img src="https://images.unsplash.com/photo-1785735555413-dbeb0669e213?w=1200&h=1150&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.62&fp-z=1.55&q=72&auto=format" alt="キャベツ、もやし、いか、かまぼこがのったちゃんぽん" loading="lazy" width="1000" height="960"><div><h2>ちゃん<wbr>ぽんは、<br>毎日<wbr>あります</h2><p class="yen"><i>850</i>円</p><p>キャベツ、<wbr>もやし、<wbr>いか、<wbr>かまぼこ。<wbr>白い<wbr>スープで<wbr>煮てあります。<wbr>大盛りは<wbr>100円です。</p></div></section>
 <section id="menu"><h2>いつもの<wbr>お品書き</h2><div class="menu">
 <div><h3>麺</h3><ul><li>ちゃん<wbr>ぽん<i>850</i></li><li>皿うどん<i>850</i></li><li>肉うどん<i>650</i></li></ul></div>
 <div><h3>ごはん</h3><ul><li>カレーライス<i>650</i></li><li>焼きめし<i>650</i></li><li>親子丼<i>700</i></li><li>おにぎり<small>1つ</small><i>120</i></li></ul></div>
