@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><body><p id="o">wait</p><script>
+// 確認用：ページの中のエラーを拾って見せる（差し替えの時に消す）
+const q=new URLSearchParams(location.search),u=q.get('u')||'index.html',L=[],o=document.getElementById('o');
+fetch(u,{cache:'reload'}).then(r=>r.text()).then(t=>{const f=document.createElement('iframe');f.style.cssText='width:390px;height:700px;border:1px solid';document.body.append(f);const D=f.contentDocument;window.hit=s=>{L.push(s);show()};
+const show=()=>o.textContent=(L.length?L.join(' / '):'no errors')+' | h='+D.documentElement.scrollHeight+' canvases='+D.querySelectorAll('canvas').length;
+D.open();D.write(t.replace(/<head>/,'<head><base href="'+new URL(u,location.href).href+'"><script>addEventListener("error",e=>parent.hit((e.message||"load fail "+(e.target.src||e.target.href))+" "+(e.lineno||"")+":"+(e.colno||"")),true);addEventListener("unhandledrejection",e=>parent.hit("rejection "+e.reason));["error","warn"].forEach(k=>{const c=console[k];console[k]=function(){parent.hit(k+" "+[].join.call(arguments," "));c.apply(console,arguments)}})<\/script>'));D.close();
+let y=0;const id=setInterval(()=>{y+=350;f.contentWindow.scrollTo(0,y);show();if(y>D.documentElement.scrollHeight+700)clearInterval(id)},160)});
+</script>
