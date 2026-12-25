@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><body style="margin:0;background:#888"><div aria-hidden="true" id="r" style="display:flex;gap:10px;align-items:flex-start"></div><script>
+// q=見本|場所|ずらし|押す所 をカンマでつなぐ
+const p=new URLSearchParams(location.search),w=+p.get('w')||390,h=+p.get('h')||844,z=+p.get('z')||1;
+setTimeout(()=>p.get('q').split(',').forEach(s=>{const[u,sel,off,cl]=s.split('|');const b=document.createElement('div');b.style.cssText=`width:${w*z}px;height:${h*z}px;overflow:hidden;flex:none;background:#fff`;const f=document.createElement('iframe');f.tabIndex=-1;f.style.cssText=`border:0;display:block;width:${w}px;height:${h}px;transform-origin:0 0;transform:scale(${z})`;f.src='/demo/'+u+'/';b.append(f);r.append(b);
+f.onload=()=>{const W=f.contentWindow,D=f.contentDocument,st=D.createElement('style');st.textContent='::-webkit-scrollbar{display:none}html{scroll-behavior:auto!important}';D.head.append(st);let c=0;const T=()=>sel?D.querySelector(sel).getBoundingClientRect().top+W.scrollY+(+off||0):(+off||0);const go=()=>{const t=T();c=Math.min(t,c+120);W.scrollTo(0,c);if(c<t)setTimeout(go,25);else if(cl)setTimeout(()=>{D.querySelector(cl).click();setTimeout(()=>W.scrollTo(0,T()),300)},600)};setTimeout(go,700)}}),+p.get('wait')||8000);
+</script>
