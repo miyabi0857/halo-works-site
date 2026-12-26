@@ -27,20 +27,20 @@ a{color:inherit}
 .nx p{font-size:calc(var(--u)*13);line-height:1.6;text-align:right}
 /* 時刻 */
 .t{position:relative;padding:calc(var(--u)*92) 0 calc(var(--u)*70)}
-.t h2{font-family:B;font-weight:400;font-size:calc(var(--u)*33);line-height:1.5;padding:0 calc(var(--u)*20)}
+.t h2{font-family:B;font-weight:400;font-size:calc(var(--u)*30);line-height:1.5;padding:0 calc(var(--u)*20)}
 .t>p{padding:calc(var(--u)*16) calc(var(--u)*20) 0;font-size:calc(var(--u)*15.5);line-height:1.9;max-width:calc(var(--u)*350)}
 .ck{position:relative;margin-top:calc(var(--u)*56)}
 .st{position:sticky;top:calc(50svh - var(--u)*190);height:0;z-index:0}
-.d{position:absolute;width:0;height:0;left:calc(var(--u)*372);top:calc(var(--u)*190)}
+.d{position:absolute;width:0;height:0;left:calc(var(--u)*366);top:calc(var(--u)*190)}
 .d .r{position:absolute;left:0;top:0;transform:rotate(var(--a,0deg));will-change:transform}
 .d .c{position:absolute;background-repeat:no-repeat;transform-origin:0 0}
 .d .s{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(40,30,22,.42) 64%,rgba(40,30,22,.2) 82%,rgba(40,30,22,0))}
 .ck ol{list-style:none;position:relative;z-index:2;padding:calc(var(--u)*20) 0 calc(var(--u)*20) calc(var(--u)*20)}
-.ck li{font-family:B;font-size:calc(var(--u)*58);line-height:1;padding:calc(var(--u)*16) 0;color:#cfc8c1;transition:color .35s;letter-spacing:-.01em}
-.ck li small{font-family:T;font-size:calc(var(--u)*14);font-weight:500;letter-spacing:0;margin-left:.6em;opacity:0;transition:opacity .35s;color:var(--k);vertical-align:.5em}
+.ck li{position:relative;font-family:B;font-size:calc(var(--u)*58);line-height:1;padding:calc(var(--u)*18) 0 calc(var(--u)*19);color:#cfc8c1;transition:color .35s;letter-spacing:-.01em}
+.ck li small{font-family:T;position:absolute;left:.25em;bottom:calc(var(--u)*-3);font-size:calc(var(--u)*13);line-height:1;font-weight:500;letter-spacing:0;opacity:0;transition:opacity .35s;color:var(--k)}
 .ck li.on{color:var(--k)}.ck li.on small{opacity:1}
 .ck li.g{padding-top:calc(var(--u)*64)}
-html:not(.js) .ck li{color:var(--k)}
+html:not(.js) .ck li{position:relative;color:var(--k)}
 footer{background:#f1eeea;padding:calc(var(--u)*34) calc(var(--u)*20) calc(var(--u)*44);font-size:13px;font-weight:400;position:relative;z-index:5}
 </style><script>document.documentElement.classList.add('js')</script></head><body>
 <div class="w">

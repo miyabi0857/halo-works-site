@@ -21,7 +21,7 @@ a{color:inherit}
 .lg{position:absolute;z-index:3;color:#fff;right:calc(var(--u)*18);top:calc(var(--u)*24);writing-mode:vertical-rl;font-family:B;font-weight:400;font-size:calc(var(--u)*39);line-height:1;letter-spacing:.12em}
 .hr{position:absolute;z-index:3;color:#fff;right:calc(var(--u)*68);top:calc(var(--u)*29);writing-mode:vertical-rl;font-size:calc(var(--u)*12.5);line-height:1.8;letter-spacing:.08em}
 .hr b{font-weight:500;text-combine-upright:all}
-.cp{position:absolute;z-index:3;right:calc(var(--u)*14);bottom:calc(var(--u)*30);font-family:B;font-weight:400;font-size:calc(var(--u)*31);line-height:1.6;letter-spacing:.01em;width:calc(var(--u)*238)}
+.cp{position:absolute;z-index:3;right:calc(var(--u)*20);bottom:calc(var(--u)*26);font-family:B;font-weight:400;font-size:calc(var(--u)*28);line-height:1.62;letter-spacing:.01em;white-space:nowrap}
 .cp span{display:block}
 .ln{position:absolute;left:calc(var(--u)*22);right:calc(var(--u)*22);bottom:calc(var(--u)*56);z-index:3;color:var(--k);font-family:B;font-size:calc(var(--u)*31);line-height:1.6;opacity:0}
 .fin{position:absolute;left:0;right:0;top:0;padding:calc(var(--u)*26) calc(var(--u)*22);opacity:0;font-family:B;color:var(--k)}
@@ -54,7 +54,7 @@ function f(now){var b=pin.getBoundingClientRect(),h=innerHeight,p=-b.top/(b.heig
  hz.style.opacity=(1-o)*i;
  se.style.transform='scale('+(1.08-.08*i+.85*e(c(.02,.8,s))).toFixed(4)+')';
  cp.style.opacity=1-c(.03,.12,s);cp.style.transform='translate3d(0,'+(-60*c(.02,.14,s)).toFixed(1)+'px,0)';
- lg.style.opacity=hr.style.opacity=1-c(.7,.78,s);sh.style.opacity=e(c(.12,.24,s))*(1-c(.74,.8,s));
+ lg.style.opacity=hr.style.opacity=1-c(.05,.14,s);sh.style.opacity=e(c(.12,.24,s))*(1-c(.74,.8,s));
  ln.forEach(function(l,k){var a=.2+k*.18,q=e(c(a,a+.05,s))*(1-e(c(a+.14,a+.18,s)));l.style.opacity=q;l.style.transform='translate3d(0,'+((1-c(a,a+.06,s))*26-c(a+.13,a+.18,s)*26).toFixed(1)+'px,0)'});
  di.style.transform='translate3d(0,'+(101*(1-e(c(.74,.9,s)))).toFixed(2)+'%,0)';fi.style.opacity=c(.88,.94,s);
  requestAnimationFrame(f)}requestAnimationFrame(f);
