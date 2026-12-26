@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>確認用</title><body style="margin:0;display:flex;gap:10px;font:14px/1.6 monospace"><iframe id=f style="width:390px;height:844px;border:0"></iframe><pre id=o style="white-space:pre-wrap;width:900px">待っています</pre><script>
+const f=document.getElementById('f'),o=document.getElementById('o');f.src='s3/2/?v='+Date.now();
+setTimeout(()=>{const w=f.contentWindow,d=f.contentDocument,L=[];const c=document.createElement('canvas');let g=null;try{g=c.getContext('webgl')}catch(e){L.push('ctx err '+e)}
+L.push('webgl: '+!!g);if(g){const x=g.getExtension('WEBGL_debug_renderer_info');L.push('renderer: '+(x?g.getParameter(x.UNMASKED_RENDERER_WEBGL):'?'));L.push('highp frag: '+JSON.stringify(g.getShaderPrecisionFormat(g.FRAGMENT_SHADER,g.HIGH_FLOAT).precision))}
+L.push('webgl2: '+!!document.createElement('canvas').getContext('webgl2'));
+const im=d.getElementById('im'),cv=d.getElementById('cv');L.push('img '+im.complete+' '+im.naturalWidth+'x'+im.naturalHeight,'canvas class=['+cv.className+'] '+cv.width+'x'+cv.height,'error: '+(w.__e||'なし'),'reduced motion: '+w.matchMedia('(prefers-reduced-motion:reduce)').matches);o.textContent=L.join('\n')},9000)
+</script>
