@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<title>めじろ食堂（ホームページの見本）｜Gear Bloom</title>
+<meta name="description" content="フライを注文のあとに揚げる食堂の、ホームページの見本です（架空のお店）。おかずの写真と値段、場所と時間がわかります。">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://images.unsplash.com"><link rel="preload" as="image" href="https://images.unsplash.com/photo-1693129361452-f9a777fe625e?w=2000&amp;q=66&amp;auto=format">
+<style>
+@font-face{font-family:B;src:url(../../shokudo/b.woff2) format("woff2");font-display:block}
+@font-face{font-family:T;src:url(../../shokudo/t5.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:T;src:url(../../shokudo/t7.woff2) format("woff2");font-weight:700;font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--W:min(100vw,600px);--P:390;--n:tan(atan2(var(--W),390px));--g:#c9d63f;--k:#17230f}
+.w,.w *{--u:calc(var(--W)/var(--P)*var(--z,1))}
+html{background:#fff;-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:T,"Hiragino Sans","Noto Sans JP",sans-serif;font-weight:500;color:var(--k);word-break:keep-all;overflow-wrap:anywhere;line-break:strict;line-height:1.9;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:.3em}img{display:block}
+.w{width:100%;max-width:600px;margin:0 auto;position:relative;overflow:clip;font-size:max(15px,calc(var(--u)*16))}
+h2{font-weight:700;font-size:calc(var(--u)*29);line-height:1.42;letter-spacing:.01em;font-feature-settings:"palt"}
+/* 切り抜いた皿 */
+.d{position:absolute;left:calc(var(--u)*var(--x));top:calc(var(--u)*var(--y));width:0;height:0;pointer-events:none}
+.d .r{position:absolute;left:0;top:0;will-change:transform}
+.d .c{position:absolute;left:0;top:0;background-repeat:no-repeat;transform-origin:0 0}
+.d .s{position:absolute;left:calc(var(--u)*var(--D)*-.53);top:calc(var(--u)*var(--D)*-.485);width:calc(var(--u)*var(--D)*1.12);height:calc(var(--u)*var(--D)*1.12);border-radius:50%;background:radial-gradient(closest-side,rgba(30,42,8,.5) 62%,rgba(30,42,8,.28) 80%,rgba(30,42,8,0))}
+/* 1画面目 */
+.h{position:relative;height:max(100svh,calc(var(--u)*720));background:var(--g);overflow:clip}
+.top{position:absolute;left:0;right:0;top:0;padding:calc(var(--u)*17) calc(var(--u)*18) 0;display:flex;justify-content:space-between;font-weight:700;font-size:calc(var(--u)*13);line-height:1.6;z-index:9}
+.top a+a{margin-left:1.1em}
+.lg{position:absolute;left:0;top:calc(var(--u)*44);width:100%;font-family:B;font-weight:400;line-height:1;font-size:calc(var(--u)*126);letter-spacing:-.03em;font-feature-settings:"palt"}
+.lg b{font-weight:400;display:block;padding-left:calc(var(--u)*8);white-space:nowrap}
+.lg b+b{position:absolute;right:calc(var(--u)*14);top:calc(var(--u)*122);padding:0}
+.ms{position:absolute;left:calc(var(--u)*18);top:calc(var(--u)*187);font-weight:700;font-size:calc(var(--u)*17);line-height:1.6;z-index:6}
+.ms+.nw{position:absolute;left:calc(var(--u)*18);top:calc(var(--u)*284);font-weight:700;font-size:calc(var(--u)*13);line-height:1.5;z-index:6}
+.h .plate{--x:250;--y:496;--D:470;z-index:2}.h .rice{--x:52;--y:706;--D:248;z-index:4}.h .miso{--x:326;--y:772;--D:204;z-index:3}.h .taku{--x:44;--y:408;--D:112;z-index:3}
+/* 揚げる */
+.f{position:relative}
+.fp{position:sticky;top:0;height:86svh;overflow:hidden;background:#2a2a26}
+.fp img{width:100%;height:112%;object-fit:cover;object-position:62% 50%;transform:translateY(var(--py,0))}
+.ft{position:relative;background:#fff;padding:calc(var(--u)*54) calc(var(--u)*22) calc(var(--u)*76)}
+.ft p{margin-top:calc(var(--u)*20)}.ft p+p{margin-top:calc(var(--u)*10)}
+.ft a{font-weight:700}
+/* おかず */
+.os{position:relative;background:#fff;padding-bottom:calc(var(--u)*120)}
+.o{position:relative}
+.o .nm{position:absolute;top:calc(var(--u)*14);writing-mode:vertical-rl;font-family:B;font-weight:400;font-size:calc(var(--u)*46);line-height:1;letter-spacing:.02em;white-space:nowrap;z-index:4}
+.o .t{position:relative;z-index:4;display:grid;grid-template-columns:auto 1fr;column-gap:calc(var(--u)*18);align-items:start;padding:0 calc(var(--u)*22)}
+.pr{font-family:B;line-height:1;white-space:nowrap;padding-top:calc(var(--u)*4)}.pr i{font-style:normal;font-size:calc(var(--u)*34);letter-spacing:-.04em}.pr small{font-size:calc(var(--u)*15);margin-left:.1em}
+.o1 .nm{left:calc(var(--u)*20)}.o1 .t{padding-top:calc(var(--u)*474)}.o1 .d{--x:308;--y:234;--D:468}
+.o2{margin-top:calc(var(--u)*88)}.o2 .nm{right:calc(var(--u)*22)}.o2 .t{padding-top:calc(var(--u)*430)}.o2 .d{--x:132;--y:214;--D:410}
+.o figure{position:relative;overflow:hidden;width:calc(var(--u)*314)}.o figure img{width:100%;height:114%;object-fit:cover;transform:translateY(var(--py,0))}
+.o3{margin-top:calc(var(--u)*88)}.o3 .nm{right:calc(var(--u)*18)}.o3 figure{height:calc(var(--u)*452)}.o3 .t{padding-top:calc(var(--u)*22)}
+.o4{margin-top:calc(var(--u)*88)}.o4 .nm{left:calc(var(--u)*18)}.o4 figure{height:calc(var(--u)*400);margin-left:auto}.o4 figure img{object-position:30% 60%}.o4 .t{padding-top:calc(var(--u)*22)}
+.os .d .s{left:calc(var(--u)*var(--D)*-.5);top:calc(var(--u)*var(--D)*-.37);width:calc(var(--u)*var(--D)*1.02);height:calc(var(--u)*var(--D)*.84);background:radial-gradient(closest-side,rgba(23,30,18,.5) 80%,rgba(23,30,18,.14) 93%,rgba(23,30,18,0))}
+.os .d.don .s{left:calc(var(--u)*var(--D)*-.3);top:calc(var(--u)*var(--D)*.31);width:calc(var(--u)*var(--D)*.62);height:calc(var(--u)*var(--D)*.13);background:radial-gradient(closest-side,rgba(23,30,18,.42) 40%,rgba(23,30,18,.16) 72%,rgba(23,30,18,0))}
+/* お品書き */
+.mn{position:relative;background:var(--g);padding:calc(var(--u)*118) calc(var(--u)*18) calc(var(--u)*58)}
+.mn .rice{--x:84;--y:-8;--D:200;z-index:3}.mn .miso{--x:262;--y:18;--D:164;z-index:2}
+.mn .ok{font-weight:700;font-size:calc(var(--u)*17);line-height:1.6}
+.mn h2{margin-top:calc(var(--u)*44)}
+.r1{display:flex;flex-direction:row-reverse;justify-content:space-between;margin-top:calc(var(--u)*26);list-style:none}
+.r1 li{display:flex;flex-direction:column;align-items:center;gap:calc(var(--u)*12);width:calc(var(--u)*36)}
+.r1 span{writing-mode:vertical-rl;font-weight:700;font-size:calc(var(--u)*18);line-height:1.2;letter-spacing:.06em;height:calc(var(--u)*124);white-space:nowrap}
+.r1 b{font-weight:700;font-size:calc(var(--u)*16);line-height:1;font-feature-settings:"palt"}
+.r1 .g span{font-family:B;font-weight:400;font-size:calc(var(--u)*20)}
+.r1+.r1{margin-top:calc(var(--u)*46)}.mn .nt{margin-top:calc(var(--u)*34)}
+/* お店 */
+.st{position:relative;background:#fff}
+.st .a{height:calc(var(--u)*440);overflow:hidden}.st .a img{width:100%;height:112%;object-fit:cover;object-position:66% 50%;transform:translateY(var(--py,0))}
+.st .b{position:absolute;right:0;top:calc(var(--u)*392);width:calc(var(--u)*206);height:calc(var(--u)*138);overflow:hidden}.st .b img{width:100%;height:100%;object-fit:cover}
+.st .x{padding:calc(var(--u)*128) calc(var(--u)*22) 0}
+dl{margin-top:calc(var(--u)*26)}dl div{display:grid;grid-template-columns:calc(var(--u)*86) 1fr;padding:calc(var(--u)*7) 0;line-height:1.7}dt{font-weight:700}
+/* 場所と時間 */
+.pl{background:#fff;padding:calc(var(--u)*92) calc(var(--u)*22) calc(var(--u)*84)}
+.tm{margin-top:calc(var(--u)*22);line-height:1.3}.tm p{display:flex;align-items:baseline;gap:calc(var(--u)*14);padding:calc(var(--u)*5) 0}.tm b{font-weight:700;font-size:calc(var(--u)*17)}.tm i{font:400 calc(var(--u)*35)/1.15 B;letter-spacing:-.02em;font-feature-settings:"palt"}
+.pl .p2{margin-top:calc(var(--u)*12)}
+.map{display:block;width:calc(100% + var(--u)*44);height:auto;margin:calc(var(--u)*34) calc(var(--u)*-22) 0}
+.tel{display:block;margin-top:calc(var(--u)*24);background:var(--k);color:#fff;text-align:center;text-decoration:none;font-weight:700;font-size:calc(var(--u)*19);line-height:calc(var(--u)*66)}
+/* 終わり */
+.en{position:relative;height:calc(var(--u)*540);overflow:hidden;background:#dcdcdc}.en img{width:100%;height:112%;object-fit:cover;object-position:47% 50%;transform:translateY(var(--py,0))}
+.en p{position:absolute;left:0;right:0;bottom:calc(var(--u)*52);text-align:center;font-weight:700;font-size:calc(var(--u)*20);line-height:1.5}
+footer{background:#fff;padding:calc(var(--u)*40) calc(var(--u)*22) calc(var(--u)*110);font-size:13px;line-height:1.85}footer p+p{margin-top:12px}
+/* 下の帯 */
+.bar{position:fixed;z-index:20;left:0;right:0;bottom:0;display:grid;grid-template-columns:1.2fr 1fr;background:var(--k);color:#fff;padding-bottom:env(safe-area-inset-bottom);transition:transform .3s}
+.bar a{height:60px;display:grid;place-items:center;font-weight:700;font-size:17px;text-decoration:none;color:#fff}.bar a+a{color:var(--g);box-shadow:inset 1px 0 0 rgba(255,255,255,.28)}
+.js .bar.off{transform:translateY(110%)}
+.msg{position:fixed;z-index:30;left:16px;right:16px;bottom:calc(76px + env(safe-area-inset-bottom));max-width:420px;margin:auto;background:#fff;color:var(--k);padding:16px 18px;font-weight:700;font-size:15px;line-height:1.7;box-shadow:0 10px 40px rgba(20,30,8,.35);opacity:0;pointer-events:none;transition:opacity .2s}.msg.on{opacity:1}
+/* 出てくる動き */
+.js .nm{clip-path:inset(-5% -20% 105% -20%);transition:clip-path .7s cubic-bezier(.2,.7,.1,1)}.js .in .nm,.js .nm.in{clip-path:inset(-5% -20% -5% -20%)}
+.js .r1 li{opacity:0;transform:translateY(calc(var(--u)*-18));transition:opacity .35s,transform .6s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*.045s)}.js .r1.in li{opacity:1;transform:none}
+.js .st .b{clip-path:inset(0 0 0 100%);transition:clip-path .8s .15s cubic-bezier(.2,.7,.1,1)}.js .st.in .b{clip-path:inset(0)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .nm,.js .r1 li,.js .st .b{clip-path:none;opacity:1;transform:none;transition:none}}
+@media(min-width:601px) and (max-width:899px){html{background:var(--g)}.w{box-shadow:0 0 60px rgba(23,35,15,.2)}}
+/*PC*/
+@media(min-width:900px){
+:root{--W:min(100vw,1760px);--P:1440;--n:tan(atan2(var(--W),1440px))}
+.w{max-width:1760px;font-size:max(16px,calc(var(--u)*18))}
+h2{font-size:calc(var(--u)*50)}
+.h{height:max(100svh,calc(var(--u)*760))}
+.top{padding:calc(var(--u)*26) calc(var(--u)*44) 0;font-size:max(14px,calc(var(--u)*17))}
+.lg{top:calc(var(--u)*72);font-size:calc(var(--u)*290);white-space:nowrap}.lg b{display:inline;padding-left:calc(var(--u)*30)}.lg b+b{position:static}
+.ms{left:calc(var(--u)*48);top:calc(var(--u)*404);font-size:calc(var(--u)*27)}.ms+.nw{left:auto;right:calc(var(--u)*48);top:calc(var(--u)*560);font-size:calc(var(--u)*20)}
+.h .plate{--x:770;--y:712;--D:800}.h .rice{--x:318;--y:792;--D:420}.h .miso{--x:1200;--y:800;--D:330}.h .taku{--x:1206;--y:480;--D:180}
+.fp{height:100svh}.fp img{object-position:50% 40%}
+.ft{display:grid;grid-template-columns:1.15fr 1fr;column-gap:calc(var(--u)*80);padding:calc(var(--u)*130) calc(var(--u)*120) calc(var(--u)*150);align-items:start}.ft h2{grid-row:1/3}.ft p{margin-top:calc(var(--u)*12)}
+.os{display:grid;grid-template-columns:1fr 1fr;padding:0 calc(var(--u)*70) calc(var(--u)*220);column-gap:calc(var(--u)*40)}
+.o,.o *{--z:1.58}.o .c{--zz:1.58}.o{margin-top:0!important}.o2,.o4{top:calc(var(--W)/1440*230)}.o3,.o4{margin-top:calc(var(--W)/1440*150)!important}
+.o .t p+p,.o .t p:last-child{font-size:max(16px,calc(var(--W)/1440*18))}
+.mn{padding:calc(var(--u)*150) calc(var(--u)*90) calc(var(--u)*110);display:grid;grid-template-columns:1fr;}
+.mn .rice{--x:300;--y:-10;--D:330}.mn .miso{--x:590;--y:20;--D:250}.mn .ok{position:absolute;left:calc(var(--u)*760);top:calc(var(--u)*56);font-size:calc(var(--u)*26)}
+.mn h2{margin-top:calc(var(--u)*70)}
+.rs{display:flex;flex-direction:row-reverse;justify-content:space-between}.r1{gap:calc(var(--u)*16);margin-top:calc(var(--u)*44)}
+.r1 li{width:calc(var(--u)*48)}.r1 span{font-size:calc(var(--u)*25);height:calc(var(--u)*176)}.r1+.r1{margin-top:calc(var(--u)*44)}.r1 .g span{font-size:calc(var(--u)*28)}.r1 b{font-size:calc(var(--u)*20)}
+.st{display:grid;grid-template-columns:calc(var(--u)*800) 1fr}.st .a{height:calc(var(--u)*760)}.st .b{left:calc(var(--u)*640);right:auto;top:calc(var(--u)*560);width:calc(var(--u)*400);height:calc(var(--u)*268)}
+.st .x{padding:calc(var(--u)*76) calc(var(--u)*30) 0 calc(var(--u)*84)}dl div{grid-template-columns:calc(var(--u)*120) 1fr}
+.pl{display:grid;grid-template-columns:1fr 1.25fr;column-gap:calc(var(--u)*80);padding:calc(var(--u)*220) calc(var(--u)*120) calc(var(--u)*150);align-content:start}.pl>*{grid-column:1}.pl .map{grid-column:2;grid-row:1/6;width:100%;margin:0}
+.tm b{font-size:calc(var(--u)*22)}.tm i{font-size:calc(var(--u)*54)}.tel{font-size:calc(var(--u)*22);line-height:calc(var(--u)*78);align-self:start}
+.en{height:calc(var(--u)*760)}.en p{font-size:calc(var(--u)*30);bottom:calc(var(--u)*46)}
+footer{padding:calc(var(--u)*56) calc(var(--u)*120)}.bar{display:none}.msg{bottom:40px}
+}
+</style></head><body data-hero="https://images.unsplash.com/photo-1693129361452-f9a777fe625e?w=2000&q=66&auto=format">
+<div class="w" id="w">
+<header class="h" id="top">
+<p class="top"><span>昼 11:00〜14:30　夜 17:00〜20:00</span><span><a href="#menu">お品書き</a><a href="#place">場所</a></span></p>
+<h1 class="lg" aria-label="めじろ食堂"><b aria-hidden="true">めじろ</b><b aria-hidden="true">食堂</b></h1>
+<p class="ms">フライは、<br>注文のあとに<br>揚げます。</p><p class="nw">あじフライ<br>850円</p>
+<div class="d plate" data-id="plate"><div class="r"><i class="s"></i><i class="c" style="width:1297.5px;height:865px;background-image:url(https://images.unsplash.com/photo-1693129361452-f9a777fe625e?w=2000&q=66&auto=format);background-size:1297.5px 865px;clip-path:path('M406.5 432A354 356 0 1 1 1114.5 432A354 356 0 1 1 406.5 432ZM447 747L1050 682L1054 720L451 776Z');transform:scale(calc(var(--n)*var(--zz,1)*var(--D)/710)) translate(-760.5px,-432px)"></i></div></div><div class="d rice" data-id="rice"><div class="r"><i class="s"></i><i class="c" style="width:1297.5px;height:865px;background-image:url(https://images.unsplash.com/photo-1693129361452-f9a777fe625e?w=2000&q=66&auto=format);background-size:1297.5px 865px;clip-path:path('M35 636A191 191 0 1 1 417 636A191 191 0 1 1 35 636Z');transform:scale(calc(var(--n)*var(--zz,1)*var(--D)/382)) translate(-226px,-636px)"></i></div></div><div class="d miso" data-id="miso"><div class="r"><i class="s"></i><i class="c" style="width:1297.5px;height:865px;background-image:url(https://images.unsplash.com/photo-1693129361452-f9a777fe625e?w=2000&q=66&auto=format);background-size:1297.5px 865px;clip-path:path('M62 206A160 162 0 1 1 382 206A160 162 0 1 1 62 206Z');transform:scale(calc(var(--n)*var(--zz,1)*var(--D)/322)) translate(-222px,-206px)"></i></div></div><div class="d taku" data-id="taku"><div class="r"><i class="s"></i><i class="c" style="width:1297.5px;height:865px;background-image:url(https://images.unsplash.com/photo-1693129361452-f9a777fe625e?w=2000&q=66&auto=format);background-size:1297.5px 865px;clip-path:path('M1003.5 135A102 102 0 1 1 1207.5 135A102 102 0 1 1 1003.5 135Z');transform:scale(calc(var(--n)*var(--zz,1)*var(--D)/204)) translate(-1105.5px,-135px)"></i></div></div>
+</header>
+<main>
+<section class="f"><div class="fp" data-p><picture><source media="(min-width:900px)" srcset="https://images.unsplash.com/photo-1763218412758-1539a5cb9237?w=2000&amp;h=1300&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.66&amp;fp-y=.46&amp;fp-z=1.36&amp;q=72&amp;auto=format"><img src="https://images.unsplash.com/photo-1763218412758-1539a5cb9237?w=1900&amp;q=68&amp;auto=format" alt="油の鍋で、菜箸を使って揚げているところ" width="1500" height="1000"></picture></div>
+<div class="ft"><h2>揚げるのに、<br>8分ほど<wbr>かかります。</h2><p>衣を<wbr>つけるのも、<wbr>注文の<wbr>あとです。<wbr>急いでいる<wbr>ときは、<wbr>カレーを<wbr>どうぞ。<wbr>すぐに<wbr>出せます。</p><p>先に<a href="#place" data-tel>電話</a>を<wbr>もらえれば、<wbr>着く<wbr>時間に<wbr>合わせて<wbr>揚げます。</p></div></section>
+<section class="os" aria-label="おかず">
+<article class="o o1" data-in><h3 class="nm">ひれかつ</h3><div class="d hire" data-id="hire"><div class="r"><i class="s"></i><i class="c" style="width:1153px;height:865px;background-image:url(https://images.unsplash.com/photo-1770966666361-b448e634e163?w=1700&q=66&auto=format);background-size:1153px 865px;clip-path:path('M78 441A503 421 0 1 1 1084 441A503 421 0 1 1 78 441ZM396 60L398 42L406 30L438 26L446 7L464 12L516 2L540 0L572 0L580 14L606 22L606 60Z');transform:scale(calc(var(--n)*var(--zz,1)*var(--D)/1008)) translate(-581px,-446px)"></i></div></div><div class="t"><p class="pr"><i>950</i><small>円</small></p><p>厚めに<wbr>切って、<wbr>3つ。<wbr>ソースの<wbr>ほかに、<wbr>塩も<wbr>置いています。</p></div></article>
+<article class="o o2" data-in><h3 class="nm">かつ丼</h3><div class="d don" data-id="don"><div class="r"><i class="s"></i><i class="c" style="width:865px;height:865px;background-image:url(https://images.unsplash.com/photo-1762398948309-efc21c1f3764?w=1500&q=68&auto=format);background-size:865px 865px;clip-path:path('M38 408C40 330 110 252 220 208C300 178 400 170 470 174C590 180 700 226 770 292C822 342 843 400 841 446C838 494 806 548 756 594C742 607 732 616 724 630C704 668 670 700 620 722C594 734 566 744 538 750C520 768 478 777 430 777C376 777 338 768 316 742C282 731 246 712 214 688C178 660 152 622 134 580C96 548 62 508 48 466C40 444 37 428 38 408Z');transform:scale(calc(var(--n)*var(--zz,1)*var(--D)/804)) translate(-440px,-470px)"></i></div></div><div class="t"><p class="pr"><i>800</i><small>円</small></p><p>卵は<wbr>2回に<wbr>分けて<wbr>入れて、<wbr>半熟の<wbr>ままで<wbr>出します。</p></div></article>
+<article class="o o3" data-in><h3 class="nm">とり天</h3><figure data-p><img src="https://images.unsplash.com/photo-1794380726254-71c9cfd24dcc?w=1100&amp;q=72&amp;auto=format" alt="山盛りのとり天に、ごはん、みそ汁、漬物が付いた定食" loading="lazy" width="1000" height="1500"></figure><div class="t"><p class="pr"><i>750</i><small>円</small></p><p>から<wbr>し酢じょうゆで<wbr>食べます。</p></div></article>
+<article class="o o4" data-in><h3 class="nm">から揚げ</h3><figure data-p><img src="https://images.unsplash.com/photo-1679640616372-424bc1ede223?w=1100&amp;q=72&amp;auto=format" alt="千切りキャベツを添えたから揚げと、みそ汁" loading="lazy" width="1000" height="1500"></figure><div class="t"><p class="pr"><i>800</i><small>円</small></p><p>もも<wbr>肉を、しょうが<wbr>じょうゆに<wbr>ひと<wbr>晩つけます。</p></div></article>
+</section>
+<section class="mn" id="menu"><div class="d rice" data-id="rice"><div class="r"><i class="s"></i><i class="c" style="width:1297.5px;height:865px;background-image:url(https://images.unsplash.com/photo-1693129361452-f9a777fe625e?w=2000&q=66&auto=format);background-size:1297.5px 865px;clip-path:path('M35 636A191 191 0 1 1 417 636A191 191 0 1 1 35 636Z');transform:scale(calc(var(--n)*var(--zz,1)*var(--D)/382)) translate(-226px,-636px)"></i></div></div><div class="d miso" data-id="miso"><div class="r"><i class="s"></i><i class="c" style="width:1297.5px;height:865px;background-image:url(https://images.unsplash.com/photo-1693129361452-f9a777fe625e?w=2000&q=66&auto=format);background-size:1297.5px 865px;clip-path:path('M62 206A160 162 0 1 1 382 206A160 162 0 1 1 62 206Z');transform:scale(calc(var(--n)*var(--zz,1)*var(--D)/322)) translate(-222px,-206px)"></i></div></div>
+<p class="ok">ごはんとみそ汁は、<br>おかわりできます。</p>
+<h2>お品書き</h2><div class="rs"><ul class="r1"><li class="g" style="--i:0"><span>定食</span></li><li style="--i:1"><span>あじフライ</span><b>850</b></li><li style="--i:2"><span>ひれかつ</span><b>950</b></li><li style="--i:3"><span>とり天</span><b>750</b></li><li style="--i:4"><span>から揚げ</span><b>800</b></li><li style="--i:5"><span>えびフライ</span><b>980</b></li><li style="--i:6"><span>しょうが焼き</span><b>800</b></li><li style="--i:7"><span>さばの塩焼き</span><b>780</b></li><li style="--i:8"><span>肉野菜炒め</span><b>750</b></li></ul><ul class="r1"><li class="g" style="--i:0"><span>丼とカレー</span></li><li style="--i:1"><span>かつ丼</span><b>800</b></li><li style="--i:2"><span>親子丼</span><b>700</b></li><li style="--i:3"><span>カレー</span><b>650</b></li><li style="--i:4"><span>かつカレー</span><b>900</b></li><li class="g" style="--i:5"><span>もう一品</span></li><li style="--i:6"><span>ポテトサラダ</span><b>150</b></li><li style="--i:7"><span>冷ややっこ</span><b>120</b></li><li style="--i:8"><span>納豆</span><b>80</b></li><li style="--i:9"><span>生たまご</span><b>60</b></li></ul></div>
+<p class="nt">定食には、<wbr>ごはん、<wbr>みそ汁、<wbr>漬物が<wbr>付きます。<wbr>値段は<wbr>税込みです。<wbr>あじは、<wbr>入らない<wbr>日が<wbr>あります。</p></section>
+<section class="st" data-in><div class="a" data-p><img src="https://images.unsplash.com/photo-1758779527960-777b21adcdea?w=1700&amp;q=70&amp;auto=format" alt="揚げものを箸で持ち上げる手" loading="lazy" width="1500" height="1000"></div><div class="b"><img src="https://images.unsplash.com/photo-1790102563096-64a25de9e9c0?w=900&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.36&amp;fp-y=.40&amp;fp-z=1.7&amp;q=72&amp;auto=format" alt="カウンターの上に重ねた丼" loading="lazy" width="900" height="600"></div>
+<div class="x"><h2>昼は、ひとりの<br>お客さんが<wbr>多いです。</h2><dl><div><dt>席</dt><dd>カウンター8席、<wbr>4人席が<wbr>3つ</dd></div><div><dt>子ども</dt><dd>子ども<wbr>用の<wbr>いすが<wbr>あります</dd></div><div><dt>持ち帰り</dt><dd>丼と<wbr>フライは、<wbr>持ち帰れます</dd></div><div><dt>支払い</dt><dd>現金、<wbr>カード、<wbr>QRコード</dd></div><div><dt>車</dt><dd>店の<wbr>横に<wbr>3台とめられます</dd></div></dl></div></section>
+<section class="pl" id="place"><h2>場所と時間</h2><div class="tm"><p><b>昼</b><i>11:00〜14:30</i></p><p><b>夜</b><i>17:00〜20:00</i></p></div><p class="p2">日曜と<wbr>祝日は<wbr>休みです。</p>
+<svg class="map" viewBox="0 0 390 262" role="img" aria-label="地図。電停「みなと町」から橋を渡った角に、めじろ食堂があります"><path d="M0 0H390V262H0Z" fill="#eef0e6"/><path d="M0 128C80 118 120 140 196 132S330 108 390 118V166C320 158 280 176 200 180S70 170 0 178Z" fill="#a9d3e6"/><path d="M0 52H390" stroke="#fff" stroke-width="30"/><path d="M0 47H390M0 57H390" stroke="#17230f" stroke-width="1.6"/><path d="M236 52V262M0 220H390" stroke="#fff" stroke-width="24"/><path d="M222 120V188M250 120V188" stroke="#17230f" stroke-width="2.4"/><path d="M190 40H282V64H190Z" fill="#17230f"/><path d="M196 52C214 74 232 82 236 108V200" fill="none" stroke="#17230f" stroke-width="4" stroke-dasharray="1 9" stroke-linecap="round"/><path d="M256 186H356V214H256Z" fill="#c9d63f"/><circle cx="236" cy="206" r="9" fill="#17230f"/><circle cx="236" cy="206" r="4" fill="#c9d63f"/><g font-family="T,sans-serif" font-weight="700" fill="#17230f"><text x="306" y="206" text-anchor="middle" font-size="16">めじろ食堂</text><text x="236" y="57" text-anchor="middle" font-size="14" fill="#fff">みなと町</text><text x="262" y="154" font-size="14">橋</text><text x="60" y="160" font-size="14">川</text><text x="60" y="34" font-size="13">路面電車</text></g></svg>
+<p class="p2">長崎県〇〇市みなと<wbr>町2-7<br>路面電車<wbr>「みなと<wbr>町」から、<wbr>橋を<wbr>渡って<wbr>2分です。</p><a class="tel" href="#place" data-tel>電話する</a></section>
+<section class="en" data-p><img src="https://images.unsplash.com/photo-1789082976806-6b74c49bfe06?w=1700&amp;q=72&amp;auto=format" alt="食べ終わった白い茶わんと箸" loading="lazy" width="1500" height="1000"><p>おそまつさまでした。</p></section>
+</main>
+<footer><p><b>これは<wbr> Gear Bloom が<wbr>つくった、<wbr>ホームページの<wbr>見本です。</b><br>めじろ<wbr>食堂は<wbr>架空の<wbr>お店です。<wbr>料理、<wbr>値段、<wbr>場所、<wbr>営業時間も、<wbr>すべて<wbr>架空の<wbr>ものです。</p><p><a href="https://gearbloom.jp/">Gear Bloom の<wbr>ページへ</a></p><p>写真：Unsplash<wbr>（Masaaki Komori、<wbr>Zhang Ziyu、<wbr>Kouji Tsuru、<wbr>waa towaw、<wbr>Yosuke Ota、<wbr>Agata Malankiewicz、<wbr>Danielle-Claude Bélanger）</p></footer>
+</div>
+<nav class="bar" id="bar" aria-label="電話と地図"><a href="#place" data-tel>電話する</a><a href="#place">場所と時間</a></nav><div class="msg" id="msg" role="status"></div>
+</body></html>
