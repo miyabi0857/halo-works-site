@@ -11,10 +11,12 @@ body{font-family:T,sans-serif;font-weight:500;color:var(--k);word-break:keep-all
 a{color:inherit}
 .w{width:min(100vw,480px);margin:0 auto;position:relative;overflow:clip}
 .h{position:relative;height:max(100svh,calc(var(--u)*680));background:#3a302b;color:#fff;overflow:hidden}
-.h img,.h canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.h img{object-fit:cover;object-position:54% 50%}
-.h canvas{opacity:0;transition:opacity .8s}
-.h canvas.on{opacity:1}
+.pz{position:absolute;inset:0;transform-origin:50% 70%}
+.pz img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:54% 50%}
+.pz canvas{position:absolute;display:block;opacity:0;transition:opacity 1.2s}
+.pz canvas.on{opacity:1}
+.js .pz{transform:scale(1.07)}.js .pz.on{transform:none;transition:transform 7s cubic-bezier(.2,.6,.2,1)}
+@media(prefers-reduced-motion:reduce){.js .pz{transform:none}}
 .v{position:absolute;left:calc(var(--u)*20);top:calc(var(--u)*24);writing-mode:vertical-rl;font-family:B;font-weight:400;font-size:calc(var(--u)*47);line-height:1.3;letter-spacing:.02em;font-feature-settings:"vpal"}
 .v span{display:inline-block}
 .v .l{display:block}
@@ -44,7 +46,7 @@ html:not(.js) .ck li{position:relative;color:var(--k)}
 footer{background:#f1eeea;padding:calc(var(--u)*34) calc(var(--u)*20) calc(var(--u)*44);font-size:13px;font-weight:400;position:relative;z-index:5}
 </style><script>document.documentElement.classList.add('js')</script></head><body>
 <div class="w">
-<section class="h" id="h"><img id="im" crossorigin="anonymous" src="https://images.unsplash.com/photo-1577110058859-74547db40bc0?w=1080&q=78&auto=format" alt="炊きたてのごはんから、窓の光の中へ湯気が上がっている"><canvas id="cv" aria-hidden="true"></canvas>
+<section class="h" id="h"><div class="pz" id="pz"><img id="im" crossorigin="anonymous" src="https://images.unsplash.com/photo-1577110058859-74547db40bc0?w=1080&q=78&auto=format" alt="炊きたてのごはんから、窓の光の中へ湯気が上がっている"><canvas id="cv" aria-hidden="true"></canvas></div>
 <p class="v" id="v"><span class="l">三十分おきに、</span><span class="l">炊きたて。</span></p>
 <div class="nx"><h1>めじろ食堂</h1><p>昼 11:00〜14:30<br>夜 17:00〜20:00</p></div></section>
 <section class="t"><h2>つぎの<wbr>炊きあがりに<br>合わせて、<wbr>来てください</h2>
@@ -61,34 +63,33 @@ function fit(){D.documentElement.style.setProperty('--n',Math.min(innerWidth,480
 var v=D.getElementById('v'),n=0;[].forEach.call(v.querySelectorAll('.l'),function(l){var s=l.textContent;l.setAttribute('aria-label',s);l.innerHTML=s.split('').map(function(c){return '<i aria-hidden="true" style="--i:'+(n++)+'">'+c+'</i>'}).join('')});
 var im=D.getElementById('im'),cv=D.getElementById('cv');
 function show(){v.classList.add('on')}
-/* 写真の湯気だけを動かす */
-function start(){show();if(rm)return;
- var gl=cv.getContext('webgl',{antialias:false,alpha:false,powerPreference:'low-power'});if(!gl)return;
- var vs='attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0.,1.);}',
- fs='precision highp float;varying vec2 v;uniform sampler2D t;uniform vec2 r,o;uniform float T;'+
- 'float h(vec2 p){return fract(sin(dot(p,vec2(41.3,289.1)))*43758.5453);}'+
- 'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}'+
- 'float b(vec2 p){float s=0.,a=.5;for(int i=0;i<4;i++){s+=a*n(p);p=p*2.03+7.1;a*=.5;}return s;}'+
- 'void main(){vec2 c=vec2(o.x+(v.x-.5)*r.x,o.y+(.5-v.y)*r.y);'+
- 'float m=smoothstep(.655,.50,c.y)*smoothstep(.66,.47,c.x+max(0.,.12-c.y)*-.6)*smoothstep(-.02,.06,c.x);'+
- 'vec2 q=vec2(c.x*3.2,c.y*2.4);float a=b(q+vec2(0.,T*.10)),d=b(q*1.7+vec2(5.2,T*.16));'+
- 'vec2 fl=vec2((a-.5)*.085+(d-.5)*.05,.085+.05*a)*m;'+
- 'float ph=T*.085+n(c*3.)*.35,p0=fract(ph),p1=fract(ph+.5),w=abs(1.-2.*p0);'+
- 'vec3 s0=texture2D(t,c+fl*p0).rgb,s1=texture2D(t,c+fl*p1+vec2(.004,0.)*m).rgb;vec3 k=mix(s0,s1,w);'+
- 'float e=b(vec2(c.x*5.+(a-.5)*1.6,c.y*3.1+T*.30));k+=vec3(.86,.83,.80)*m*pow(max(0.,e-.34),1.5)*.62*smoothstep(-.1,.35,c.y);'+
- 'k=pow(k,vec3(.90))*vec3(1.05,1.03,1.0);gl_FragColor=vec4(k,1.);}';
- function sh(t,s){var x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(x);return x}
- var P=gl.createProgram();gl.attachShader(P,sh(gl.VERTEX_SHADER,vs));gl.attachShader(P,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(P);gl.useProgram(P);
- gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(P,0,'p');gl.vertexAttribPointer(gl.getAttribLocation(P,'p'),2,gl.FLOAT,false,0,0);
- gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);
- gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,im);
- var L=function(x){return gl.getUniformLocation(P,x)},uR=L('r'),uO=L('o'),uT=L('T'),W,H,on=true,z0=performance.now(),k=0;
- function size(){var d=Math.min(devicePixelRatio||1,1.75);W=cv.width=Math.round(cv.clientWidth*d);H=cv.height=Math.round(cv.clientHeight*d);gl.viewport(0,0,W,H)}
- size();addEventListener('resize',size);
- if('IntersectionObserver'in window)new IntersectionObserver(function(e){on=e[0].isIntersecting}).observe(cv);
- function f(now){if(on&&(k++%2==0)){var T=(now-z0)/1000,ia=im.naturalWidth/im.naturalHeight,ca=W/H,rx=1,ry=1;if(ca<ia)rx=ca/ia;else ry=ia/ca;
-   var z=1.06-.06*Math.min(1,T/9);gl.uniform2f(uR,rx/1.0*z/1.06,ry*z/1.06);gl.uniform2f(uO,.5*rx/1.0+(1.-rx)*.54,.5);gl.uniform1f(uT,T);gl.drawArrays(gl.TRIANGLES,0,3);if(!cv.className)cv.className='on'}
-  requestAnimationFrame(f)}requestAnimationFrame(f)}
+/* 写真の湯気だけを動かす（ふつうの2Dの画面で、小さく描いて重ねる） */
+function start(){show();D.getElementById('pz').classList.add('on');if(rm)return;
+ var X1=.70,Y1=.655,iw=im.naturalWidth,ih=im.naturalHeight,w=170,h=Math.round(w*(ih*Y1)/(iw*X1)),t=D.createElement('canvas');t.width=w;t.height=h;
+ var tc=t.getContext('2d',{willReadFrequently:true});tc.imageSmoothingQuality='high';tc.drawImage(im,0,0,iw*X1,ih*Y1,0,0,w,h);
+ var S=tc.getImageData(0,0,w,h).data;cv.width=w;cv.height=h;var c=cv.getContext('2d'),O=c.createImageData(w,h),B=O.data;
+ /* つなぎ目のない、もやの模様 */
+ var N=new Float32Array(65536),amp=.5,q,x,y,k;[4,8,16,32].forEach(function(F,z){var g=new Float32Array(F*F);for(k=0;k<F*F;k++){q=Math.sin((k+1)*127.1+z*311.7)*43758.5453;g[k]=q-Math.floor(q)}
+  for(y=0;y<256;y++)for(x=0;x<256;x++){var u=x*F/256,v0=y*F/256,a=u|0,b=v0|0,fx=u-a,fy=v0-b;fx=fx*fx*(3-2*fx);fy=fy*fy*(3-2*fy);var a1=(a+1)%F,b1=(b+1)%F;
+   N[y*256+x]+=amp*((g[b*F+a]*(1-fx)+g[b*F+a1]*fx)*(1-fy)+(g[b1*F+a]*(1-fx)+g[b1*F+a1]*fx)*fy)}amp*=.5});
+ function ss(a,b,x){x=(x-a)/(b-a);x=x<0?0:x>1?1:x;return x*x*(3-2*x)}
+ var ID=[],VX=[],VY=[],OF=[],M=[],NX=[],NY=[];
+ for(y=0;y<h;y++)for(x=0;x<w;x++){var cx=x/w*X1,cy=y/h*Y1,m=ss(.645,.50,cy)*ss(.67,.47,cx+Math.max(0,.12-cy)*-.6);if(m<.01)continue;
+  var n1=N[(((cy*300)|0)&255)*256+(((cx*330)|0)&255)],n2=N[(((cy*210+90)|0)&255)*256+(((cx*250+40)|0)&255)];
+  ID.push(y*w+x);M.push(m);VX.push((n1-.47)*.16*m/X1*w);VY.push((.10+.07*n2)*m/Y1*h);OF.push(n2*1.1);NX.push(cx*300);NY.push(cy*170)}
+ var L=ID.length,on=true,z0=performance.now(),last=0,w1=w-1.001,h1=h-1.001;
+ function lay(){var W=cv.parentNode.clientWidth,H=cv.parentNode.clientHeight,k=Math.max(W/iw,H/ih);cv.style.left=(W-iw*k)*.54+'px';cv.style.top=(H-ih*k)*.5+'px';cv.style.width=iw*k*X1+'px';cv.style.height=ih*k*Y1+'px'}
+ lay();addEventListener('resize',lay);
+ if('IntersectionObserver'in window)new IntersectionObserver(function(e){on=e[0].isIntersecting}).observe(D.getElementById('h'));
+ function f(now){requestAnimationFrame(f);if(!on||now-last<38)return;last=now;var T=(now-z0)/1000;
+  for(var i=0;i<L;i++){var id=ID[i],x=id%w,y=(id/w)|0,ph=T*.15+OF[i],p0=ph-Math.floor(ph),p1=p0<.5?p0+.5:p0-.5,wt=p0<.5?1-2*p0:2*p0-1,o=id*4,
+   ax=x+VX[i]*p0,ay=y+VY[i]*p0,bx=x+VX[i]*p1,by=y+VY[i]*p1;ax=ax<0?0:ax>w1?w1:ax;ay=ay<0?0:ay>h1?h1:ay;bx=bx<0?0:bx>w1?w1:bx;by=by<0?0:by>h1?h1:by;
+   var xa=ax|0,ya=ay|0,xb=bx|0,yb=by|0,A=(ya*w+xa)*4,C=(yb*w+xb)*4,u=ax-xa,v=ay-ya,r=bx-xb,s=by-yb,R=w*4,
+    e=N[(((NY[i]+T*34)|0)&255)*256+(((NX[i]+VX[i]*2+T*5)|0)&255)],g=(e-.40)*M[i]*150;g=g<0?g*.35:g;
+   for(var k=0;k<3;k++){var sa=(S[A+k]*(1-u)+S[A+4+k]*u)*(1-v)+(S[A+R+k]*(1-u)+S[A+R+4+k]*u)*v,sb=(S[C+k]*(1-r)+S[C+4+k]*r)*(1-s)+(S[C+R+k]*(1-r)+S[C+R+4+k]*r)*s;B[o+k]=sa*(1-wt)+sb*wt+g}
+   B[o+3]=M[i]*255}
+  c.putImageData(O,0,0);if(!cv.className)cv.className='on'}
+ requestAnimationFrame(f)}
 var done=0;function go(){if(done)return;done=1;try{start()}catch(e){window.__e=String(e);show()}}
 if(im.complete&&im.naturalWidth)go();else{im.onload=go;im.onerror=show}setTimeout(show,4000);
 /* 時刻と、釜のごはん */

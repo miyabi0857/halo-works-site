@@ -3,5 +3,5 @@ const f=document.getElementById('f'),o=document.getElementById('o');f.src='s3/2/
 setTimeout(()=>{const w=f.contentWindow,d=f.contentDocument,L=[];const c=document.createElement('canvas');let g=null;try{g=c.getContext('webgl')}catch(e){L.push('ctx err '+e)}
 L.push('webgl: '+!!g);if(g){const x=g.getExtension('WEBGL_debug_renderer_info');L.push('renderer: '+(x?g.getParameter(x.UNMASKED_RENDERER_WEBGL):'?'));L.push('highp frag: '+JSON.stringify(g.getShaderPrecisionFormat(g.FRAGMENT_SHADER,g.HIGH_FLOAT).precision))}
 L.push('webgl2: '+!!document.createElement('canvas').getContext('webgl2'));
-const im=d.getElementById('im'),cv=d.getElementById('cv');L.push('img '+im.complete+' '+im.naturalWidth+'x'+im.naturalHeight,'canvas class=['+cv.className+'] '+cv.width+'x'+cv.height,'error: '+(w.__e||'なし'),'reduced motion: '+w.matchMedia('(prefers-reduced-motion:reduce)').matches);o.textContent=L.join('\n')},9000)
+L.push('frame ok');const im=d.getElementById('im'),cv=d.getElementById('cv');L.push('img '+im.complete+' '+im.naturalWidth+'x'+im.naturalHeight,'canvas class=['+cv.className+'] '+cv.width+'x'+cv.height,'error: '+(w.__e||'なし'),'reduced motion: '+w.matchMedia('(prefers-reduced-motion:reduce)').matches);o.textContent=L.join('\n')},9000)
 </script>
