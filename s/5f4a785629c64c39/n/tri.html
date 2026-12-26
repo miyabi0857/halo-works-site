@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>確認用</title><style>body{margin:0;display:flex;gap:14px;background:#999}iframe{border:0;background:#fff;display:block;flex:none}</style><script>
+const p=new URLSearchParams(location.search),w=+p.get('w')||390,h=+p.get('h')||844,z=+p.get('z')||1,v=p.get('v')||1,ys=(p.get('y')||'').split(',');
+(p.get('u')||'s3/1/,s3/2/,s3/3/').split(',').forEach((u,i)=>{const f=document.createElement('iframe');f.style.cssText=`width:${w}px;height:${h}px;zoom:${z}`;f.src=u+(u.includes('?')?'&':'?')+'v='+v;document.body.append(f);
+const y=+(ys[i]??ys[0]??0);f.onload=()=>{let k=0;const t=setInterval(()=>{const d=f.contentWindow;d.scrollTo(0,Math.min(y,++k*y/12));if(k>=12)clearInterval(t)},90)}});
+</script>
